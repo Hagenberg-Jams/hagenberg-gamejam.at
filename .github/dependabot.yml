@@ -1,9 +1,12 @@
 version: 2
 updates:
-  # One pull request per week for all PHP packages, including the Jam Engine.
+  # One pull request per week for the PHP packages. The Jam Engine is left out: each release of it comes with
+  # its own pull request right away (`composer update-sites` in the engine), together with its shared workflow.
   - package-ecosystem: composer
     directory: /
     schedule: { interval: weekly }
+    ignore:
+      - dependency-name: hagenberg-jams/jam-engine
     groups:
       composer:
         patterns: ['*']
@@ -14,10 +17,4 @@ updates:
     groups:
       npm:
         patterns: ['*']
-  # The shared workflow of the Jam Engine, pinned to a release like the package.
-  - package-ecosystem: github-actions
-    directory: /
-    schedule: { interval: weekly }
-    groups:
-      actions:
-        patterns: ['*']
+  # No github-actions entry: the only workflow is the shared one of the Jam Engine, which is updated with the engine.
