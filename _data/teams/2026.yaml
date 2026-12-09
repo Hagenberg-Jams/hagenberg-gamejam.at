@@ -1,0 +1,52 @@
+# The teams of the Game Jam 2026, from the confirmed registrations of 9 Dec 2026.
+# The upload page offers these names, and the room choice at /rooms counts `people`, the people of a team on site.
+# people: 0 takes part remotely and gets no room. Do not rename a team after its first upload or room choice.
+# Hato is still in two teams (Arbeitsgruppe Schwul und Europäisch, Die Feuchten Arbeitslosen ...): once Hato has decided,
+# lower `people` of the other team by one and correct the registration in /admin/registrations.
+teams:
+  - name: "Arbeitsgruppe Schwul und Europäisch"
+    people: 5
+  - name: "Big Quack"
+    people: 6
+  - name: "Bremer Stadtmusikanten"
+    people: 3
+  - name: "Bug Busters"
+    people: 6
+  - name: "Creative Name Needed"
+    people: 4
+  - name: "🐟 Die Feuchten Arbeitslosen Spezifischen Spezifische 🐟"
+    people: 4
+  - name: "Dr. Christoph's Psychatrie für AI-Psychosis"
+    people: 6
+  - name: "Eenmanszaak"
+    people: 1
+  - name: "Elysion"
+    people: 5
+  - name: "Exploding Gammaray Kittens"
+    people: 6
+  - name: "God Damn! (sorry no swearing) Lore-accurate inting or just CTRL ALT defeat."
+    people: 3
+  - name: "Late to the Party"
+    people: 2
+  - name: "Macrohard"
+    people: 2
+  - name: "MateussDev"
+    people: 1
+  - name: "Nocturnal Ducks"
+    people: 0
+  - name: "Sackgooner"
+    people: 4
+  - name: "Santa’s Reindeers"
+    people: 5
+  - name: "Sleepy"
+    people: 1
+  - name: "Sluttermäuse Inc."
+    people: 6
+  - name: "SpeedMann"
+    people: 1
+  - name: "Team Edward"
+    people: 5
+  - name: "The scholars of Ksuz (René)"
+    people: 4
+  - name: "toppingless sandwich"
+    people: 2
