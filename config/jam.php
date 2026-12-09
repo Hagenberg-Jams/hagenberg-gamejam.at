@@ -127,6 +127,26 @@ return [
         ],
     ],
 
+    // Confirmed teams on site choose their room at /rooms until the start of the jam, organisers manage it at /admin/rooms.
+    // The list only fills an empty year: afterwards, rooms are added and changed on the admin page.
+    'rooms' => [
+        'enabled' => true,
+        'max_teams' => 4,
+        'list' => [
+            ['name' => 'GST', 'features' => 'Computers, graphic tablets', 'seats' => 25],
+            ['name' => 'UST', 'features' => 'Computers, graphic tablets', 'seats' => 25],
+            ['name' => 'WHS', 'features' => 'Computers', 'seats' => 24],
+            ['name' => 'SUB', 'features' => 'Computers', 'seats' => 24],
+            ['name' => 'FRG', 'features' => 'Computers (Mac)', 'seats' => 24],
+            ['name' => 'SR1.SAIL', 'features' => 'No computers', 'seats' => 24],
+            ['name' => 'GDS', 'features' => 'Computers', 'seats' => 10, 'max_teams' => 2],
+            ['name' => 'DMS', 'features' => 'Computers', 'seats' => 6, 'max_teams' => 1],
+        ],
+        'texts' => [
+            'intro' => 'Please choose a room for your team. This way, everyone knows where to set up on Saturday morning.',
+        ],
+    ],
+
     'labels' => [
         // The categories of a jam, on the year and project pages.
         'category' => 'AI usage',
