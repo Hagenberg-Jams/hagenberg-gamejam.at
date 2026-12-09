@@ -147,6 +147,12 @@ return [
         ],
     ],
 
+    // The Discord server, for jam:discord-setup, jam:discord-roles and jam:discord-archive.
+    // Members of a team get "Game Jam Alum" when its channels are archived, and the team roles stand above it.
+    'discord' => [
+        'alumni_role' => 'Game Jam Alum',
+    ],
+
     'labels' => [
         // The categories of a jam, on the year and project pages.
         'category' => 'AI usage',
