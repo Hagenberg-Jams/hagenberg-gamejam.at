@@ -97,20 +97,8 @@ sponsors:
       width: 110
       height: 64
     -
-      name: 'KEBA Logo'
-      url: 'https://www.keba.com/'
-      logo: sponsor_keba.svg
-      width: 247
-      height: 64
-    -
-      name: 'LIWEST Logo'
-      url: 'https://www.liwest.at/'
-      logo: sponsor_liwest.svg
-      width: 357
-      height: 64
-    -
-      name: 'RISC Software Logo'
-      url: 'https://www.risc-software.at/'
-      logo: sponsor_risc-software.svg
-      width: 196
+      name: 'Softwarepark Hagenberg'
+      url: 'https://www.softwarepark-hagenberg.at/'
+      logo: sponsor_softwarepark-hagenberg.svg
+      width: 62
       height: 64
