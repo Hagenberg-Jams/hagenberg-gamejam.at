@@ -91,10 +91,10 @@ sponsors:
       width: 49
       height: 64
     -
-      name: 'Freistädter Bier Logo'
+      name: 'Freistädter Bier'
       url: 'https://www.freistaedter-bier.at/'
-      logo: sponsor_freistaedter.webp
-      width: 110
+      logo: sponsor_freistadter-bier.webp
+      width: 128
       height: 64
     -
       name: 'Softwarepark Hagenberg'
