@@ -9,10 +9,10 @@ hours: 36
 categories:
   - key: purists
     name: Purists
-    description: No AI in your game. Every line of code, every asset and every text is made by your team. Asking an AI questions is fine, since search engines answer with AI anyway.
+    description: 'No AI in your game. Every line of code, every asset and every text is made by your team. Asking an AI questions is allowed (for example "What could be a reason for problem X?"), since search engines answer with AI anyway.'
   - key: pragmatists
     name: Pragmatists
-    description: AI helps here and there, for example with code completion or a single asset. Your team builds the game.
+    description: AI helps here and there, for example with code completion, solving specific problems or generating individual assets. But the focus is on your team building the game.
   - key: pilots
     name: Pilots
-    description: Heavily agentic. AI agents write most of the code or make most of the assets, and your team pilots them.
+    description: Heavily agentic. AI agents write a significant amount of the code or make many of the assets, and your team pilots them.
