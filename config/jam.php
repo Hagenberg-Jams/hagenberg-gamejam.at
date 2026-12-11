@@ -154,6 +154,10 @@ return [
         'org' => 'Hagenberg-Game-Jam-2026',
         'name' => '{team}',
         'max_users' => 10,
+        // Unity, Unreal Engine and Godot come from the engine. Everything else, such as GameMaker or Construct, takes the general template.
+        'engines' => [
+            'other' => ['label' => 'Other engine or tool', 'template' => 'template-other'],
+        ],
         'texts' => [
             'intro' => "Want to work on a shared codebase? Request a private GitHub repository for your team. It comes set up for "
                 . "your engine: `.gitignore`, `.gitattributes` with Git LFS for large files, and a README with tips for working together. "
