@@ -147,6 +147,21 @@ return [
         ],
     ],
 
+    // Teams request a private GitHub repository at /repo until the end of the jam, organisers correct requests at /admin/repos.
+    // The shared code is the GitHub secret JAM_REPO_CODE, the token for the organisation the secret JAM_GITHUB_TOKEN.
+    'repos' => [
+        'enabled' => true,
+        'org' => 'Hagenberg-Game-Jam-2026',
+        'name' => '{team}',
+        'max_users' => 10,
+        'texts' => [
+            'intro' => "Want to work on a shared codebase? Request a private GitHub repository for your team. It comes set up for "
+                . "your engine: `.gitignore`, `.gitattributes` with Git LFS for large files, and a README with tips for working together. "
+                . "All repositories share one Git LFS quota, so please keep builds and source art out of Git.\n\n"
+                . "You don't need a repository from us: any other version control is fine too.",
+        ],
+    ],
+
     // The Discord server, for jam:discord-setup, jam:discord-roles and jam:discord-archive.
     // Members of a team get "Game Jam Alum" when its channels are archived, and the team roles stand above it.
     'discord' => [
