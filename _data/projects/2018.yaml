@@ -35,6 +35,7 @@
       file: aubandln.zip
       platform: Windows
       checksum: 4fd3c95893ee2a170dc4f31f988cf6db7b6de3c79916ce284a492de318ff398b
+      size: 72106745
 -
   project:
     name: 'Barking Hard'
@@ -74,6 +75,7 @@
       file: barkinghard.zip
       platform: Windows
       checksum: d8fa7355565fc64aa1b6325a4babd979fadfb58c6523739f8275aade59abe387
+      size: 45655303
 -
   project:
     name: Beewitched
@@ -112,6 +114,7 @@
       file: beewitched.zip
       platform: Windows
       checksum: f4849471c4a6b0768d14cbe03574d354b49cd3930396c402f88c43b72e2faca5
+      size: 22160736
 -
   project:
     name: "Flakingo's Witnesses"
@@ -151,10 +154,12 @@
       file: flakingoswitnessesWin.zip
       platform: Windows
       checksum: 97c08595cc3b99dcf56d9d1a002bbec9fde8da85478cb802237cbae85369f562
+      size: 21579955
     -
       file: flakingoswitnessesMac.zip
       platform: macOS
       checksum: da9ced634277d085e3f9ba794b6ca603678e88e50a86a79fb9de7132d094c625
+      size: 23282789
 -
   project:
     name: Fluffy
@@ -193,6 +198,7 @@
       file: fluffy.zip
       platform: Windows
       checksum: e7ee501ca35b42dc6c4b2c57a8fa53d1c19b2a821d852a7e727e2912cd8e9ff3
+      size: 28364079
 -
   project:
     name: Hierarchy
@@ -227,6 +233,7 @@
       file: hierarchy.zip
       platform: Windows
       checksum: eb12cda3b59d6f7d0c97bc90937b1ea2b816dde12233de19b4c80b99977c34c8
+      size: 45545889
 -
   project:
     name: 'Lead the Beat'
@@ -263,6 +270,7 @@
       file: leadthebeat.zip
       platform: Windows
       checksum: cbbe554db3ca515a2206a2bbb2bfc0f4abe7617640159020a5a650cba42eb616
+      size: 31105950
 -
   project:
     name: 'Lego Erego'
@@ -298,6 +306,7 @@
       file: legoerego.zip
       platform: Windows
       checksum: cde73c3e9c058f828b29d27ca502119d21ad06c1a57e879ff4f81967274b9094
+      size: 24394745
 -
   project:
     name: 'Prime Delivery'
@@ -333,6 +342,7 @@
       file: primedelivery.zip
       platform: Windows
       checksum: a27b2f45d3411bfc9e0369b1877b0ee26ca874f11794665f996327db81ab6571
+      size: 69159806
 -
   project:
     name: "Quentin Québec's Quest for Questionable Quality"
@@ -371,6 +381,7 @@
       file: quintupleq.zip
       platform: Windows
       checksum: 71a26e5f6bb38552df3f55d22d6182bbb960808472f1828d5abe2267b223974e
+      size: 125379943
 -
   project:
     name: 'The Saga of Droja'
@@ -410,7 +421,9 @@
       file: thesagaofdrojaWin.zip
       platform: Windows
       checksum: 7767b63623b731a6cd00f2fc9973d39480ebfa3724f15ca3cbc23a9d1df33eaa
+      size: 144800846
     -
       file: thesagaofdrojaMac.zip
       platform: macOS
       checksum: 4af5302918a16d28c4107b6d498f43d6295b1ae014b08d6711964535c265e36f
+      size: 175871782

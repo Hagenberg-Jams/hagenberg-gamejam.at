@@ -1,2 +1,1207 @@
-# Projects for 2026 jam
-# Add project entries below using: php hyde jam:add-project
+-
+  project:
+    name: 'Cast Away'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      - **Movement:** WASD
+      - **Shooting:** Left Mouse Button (LMB)
+      - **Jumping:** Spacebar
+
+      Your mission is to protect the satellite from incoming monsters. Shoot them before they can attack and destroy it!
+
+      Defeated monsters drop upgrades that increase your power and help you survive increasingly dangerous waves.
+
+      Keep the satellite intact until the timer reaches zero to win the game. If the satellite is destroyed before time runs out, you lose!
+    description: |-
+      You are a witch stranded in a foreign dimension after your broomstick breaks down. Luckily, you discover a satellite and find a way to order a replacement broomstick through BabaYagaExpress!
+
+      However, before your order can be completed, you need to establish a connection. Until then, you must protect the satellite from waves of monsters using your magic wand and the upgrades you collect along the way.
+  team:
+    name: 'Big Quack'
+    members:
+      - 'Conny Pleichl'
+      - 'Alexander Strauss'
+      - 'Leonie Sattlecker'
+      - 'Maurice Michaeler'
+      - 'Jonathan Kirchsteiger'
+  category: pragmatists
+  winner: 'no'
+  headerimage: cast-away_header.webp
+  images:
+    -
+      file: cast-away_image1_full.webp
+      thumb: cast-away_image1_thumb.webp
+    -
+      file: cast-away_image2_full.webp
+      thumb: cast-away_image2_thumb.webp
+    -
+      file: cast-away_image3_full.webp
+      thumb: cast-away_image3_thumb.webp
+    -
+      file: cast-away_image4_full.webp
+      thumb: cast-away_image4_thumb.webp
+  download:
+    -
+      file: cast-away-Windows.zip
+      platform: Windows
+      checksum: 16493067199657d87163d951e5c0bd00367c5ffa502894e42063d1619d73838a
+      size: 120555777
+-
+  project:
+    name: 'Cat Calling'
+    players: '1'
+    controls:
+      - mouse
+    controls_text: |-
+      Only mouse control
+
+      - Left click on yellow blinking lightswitch to start connection
+      - Right click on non-blinking to try connection
+      - Click top and bottom of Rolodex (left side of the screen) to flip through the profiles and positions
+
+      Very easy concept as you try to connect cats as a phone operator on a gigantic switchboard. From left to right you see letters, top to bottom numbers for your coordinates. 
+      Your rolodex has the responding cat to these coordinates. On the right of the screen a notebook can be found that gives you a list of unique and common attributes of the cat the cat-caller is looking for.
+    description: |-
+      You are working as a phone operator and trying to connect other silly cat creatures with each other - Try to not lose or you will be reprehended
+      and have to clock out. Inspired by games like guess you receive a number of hints with which you have to connect the cats with each other on a grid.
+  team:
+    name: 'Exploding Gammaray Kittens'
+    members:
+      - 'Maximilian Kriegner'
+      - 'Lara Eck'
+      - 'Ahmet Akin'
+      - 'Helena Baranowska'
+      - 'Tobias Grantl'
+  category: purists
+  winner: 'no'
+  headerimage: cat-calling_header.webp
+  images:
+    -
+      file: cat-calling_image1_full.webp
+      thumb: cat-calling_image1_thumb.webp
+    -
+      file: cat-calling_image2_full.webp
+      thumb: cat-calling_image2_thumb.webp
+    -
+      file: cat-calling_image3_full.webp
+      thumb: cat-calling_image3_thumb.webp
+    -
+      file: cat-calling_image4_full.webp
+      thumb: cat-calling_image4_thumb.webp
+  download:
+    -
+      file: cat-calling-Windows.zip
+      platform: Windows
+      checksum: 587952d7905a5614b07249cc5a223478978bc402e6c6ffa149c50f2367d0eabd
+      size: 44254810
+-
+  project:
+    name: 'Cubed in Space'
+    players: '1'
+    controls:
+      - experimental
+      - keyboard
+      - mouse
+    controls_text: |-
+      Connect a Rubik's Cube, the following cubes should work:
+
+      - GAN Gen2 protocol smart cubes:
+          - GAN Mini ui FreePlay
+          - GAN12 ui FreePlay
+          - GAN12 ui
+          - GAN356 i Carry S
+          - GAN356 i Carry
+          - GAN356 i 3
+          - Monster Go 3Ai
+      - MoYu AI 2023 (this cube uses GAN Gen2 protocol)
+      - GAN Gen3 protocol smart cubes:
+          - GAN356 i Carry 2 <- USING THIS ONE FOR THE JAM
+      - GAN Gen4 protocol smart cubes:
+          - GAN12 ui Maglev
+          - GAN14 ui FreePlay
+
+      OR use keyboard controls
+
+      - U - rotate top layer
+      - L - rotate blue layer
+      - R - rotate green layer
+      - F - rotate orange layer
+      - B - rotate red layer
+      - D - rotate yellow layer
+      - ESC - pause menu
+
+      Open the EXE and activate the cube, it should connect automatically, else restart a few times until it works.
+
+      Rotate the layers around to position the boosters in the way you want to go, then navigate from one signal tower to the next.
+
+      Dialogs can either be navigated via mouse, space (space + ESC for quick skip), or any rotation of the cube.
+    description: "Navigate your Rubik's Ship around space to find out why the Planet exploded!"
+  team:
+    name: 'Nocturnal Ducks'
+    members:
+      - 'Elias Wolschlager'
+      - 'Nori Greinecker'
+      - 'Anja Greinecker'
+  category: purists
+  winner: 'no'
+  headerimage: cubed-in-space_header.webp
+  images:
+    -
+      file: cubed-in-space_image1_full.webp
+      thumb: cubed-in-space_image1_thumb.webp
+    -
+      file: cubed-in-space_image2_full.webp
+      thumb: cubed-in-space_image2_thumb.webp
+    -
+      file: cubed-in-space_image3_full.webp
+      thumb: cubed-in-space_image3_thumb.webp
+    -
+      file: cubed-in-space_image4_full.webp
+      thumb: cubed-in-space_image4_thumb.webp
+  download:
+    -
+      file: cubed-in-space-Windows.zip
+      platform: Windows
+      checksum: c0324cf1b916aef4f9d7c99c8c21bf74e22a7f7562dbf31c4e0a5407e5ff39dd
+      size: 37320020
+-
+  project:
+    name: 'Dead Air Checkout: Nite Mart'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      - **Mouse** — Look around from behind the counter.
+      - **Left click** — Interact with an object or pick up a note. Click again to unfold it.
+      - **Click and drag** — Turn a note over to read the back.
+      - **Mouse wheel** — Aim at the left radio knob to adjust the volume or the right knob to change stations.
+      - **Space** — Speak when a reply is available. Hold during the credits to skip them.
+      - **Tab** — Open or close your collected notes.
+      - **Esc** — Pause or resume.
+      - **R** — Restart the shift.
+
+      Just start the game!
+    description: |-
+      Ever wanted to try out an ordinary cashier job? Here is your excellent opportunity to do overtime
+      because the manager delegated his job to you AGAIN. 
+      It's quite simple to finish the shift, just follow the rules. Simple as that.
+      Disclaimer: In case of heart attack, no liability is taken either by store owners or by developers.
+  team:
+    name: 'Late to the Party'
+    members:
+      - 'Elizaveta Voropaeva'
+      - 'Sandro Tadic'
+  category: pilots
+  winner: 'no'
+  headerimage: dead-air-checkout-nite-mart_header.webp
+  images:
+    -
+      file: dead-air-checkout-nite-mart_image1_full.webp
+      thumb: dead-air-checkout-nite-mart_image1_thumb.webp
+    -
+      file: dead-air-checkout-nite-mart_image2_full.webp
+      thumb: dead-air-checkout-nite-mart_image2_thumb.webp
+    -
+      file: dead-air-checkout-nite-mart_image3_full.webp
+      thumb: dead-air-checkout-nite-mart_image3_thumb.webp
+    -
+      file: dead-air-checkout-nite-mart_image4_full.webp
+      thumb: dead-air-checkout-nite-mart_image4_thumb.webp
+    -
+      file: dead-air-checkout-nite-mart_image5_full.webp
+      thumb: dead-air-checkout-nite-mart_image5_thumb.webp
+  download:
+    -
+      file: dead-air-checkout-nite-mart-Windows.zip
+      platform: Windows
+      checksum: d01df54dae365ed253f215c92f22870e18d9a3ce31253f7bc2ad9f8d185a639c
+      size: 102794174
+-
+  project:
+    name: 'Dead Signal'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      -	WASD: walk
+      -	Mouse: Look around
+      -	Spacebar: Jump
+      -	E: Interact
+      -	Right Mouse Button: Use binoculars
+      	- Scroll wheel: zoom in and out
+      -	P: Back to main menu
+
+      1. Find a ship’s call sign
+      2. Tap it in morse to connect
+      3. Send a command:
+      	- L [.-..] turn left
+      	- R [.-.] turn right
+      	- S […] wait for 15 seconds
+      	- G [--.] go to the harbor
+      A short press is a dot, a long press is a dash.
+    description: |-
+      The power is out. The ships are still coming.
+      You’re a lighthouse keeper on a foggy night. Then the lightning strikes, the light dies and all you have left to guide the ships home is morse code.
+      Spot the ships through your binoculars, send their call sign and steer them past the rocks before it’s too late.
+  team:
+    name: Eenmanszaak
+    members:
+      - 'Gijs Elderman'
+  category: purists
+  winner: 'no'
+  headerimage: dead-signal_header.webp
+  images:
+    -
+      file: dead-signal_image1_full.webp
+      thumb: dead-signal_image1_thumb.webp
+    -
+      file: dead-signal_image2_full.webp
+      thumb: dead-signal_image2_thumb.webp
+    -
+      file: dead-signal_image3_full.webp
+      thumb: dead-signal_image3_thumb.webp
+    -
+      file: dead-signal_image4_full.webp
+      thumb: dead-signal_image4_thumb.webp
+  download:
+    -
+      file: dead-signal-Windows.zip
+      platform: Windows
+      checksum: b8807f4c47307cd39a89d3ae6d46833325cc1181ff1e74974df3ec5e0f267452
+      size: 41932652
+-
+  project:
+    name: 'Diep Journey'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      - *Movement* = W/A/S/D
+      - *Interact/Open/Talk* = F 
+      - *Pick Dialogue Option* = Mouse + Left click
+
+      Be aware of your surroundings. Some suspicious or interesting places may be important for later. Remember to talk to people, as they can give valuable hints.
+    description: "Diep's journey is a small puzzle adventure with an interesting twist on the 'player + protagonist' dynamic. Meet some quirky characters and explore a colorful world with challenging puzzles. Will you help Diep to reach their home, or will you take a different path?"
+  team:
+    name: 'Creative Name Needed'
+    members:
+      - 'Niklas Mikeska'
+      - 'Andreas Schrattenecker'
+      - 'Aaron Bandion'
+      - 'Noah-Pascal Holst'
+  category: pragmatists
+  winner: 'no'
+  headerimage: diep-journey_header.webp
+  images:
+    -
+      file: diep-journey_image1_full.webp
+      thumb: diep-journey_image1_thumb.webp
+    -
+      file: diep-journey_image2_full.webp
+      thumb: diep-journey_image2_thumb.webp
+    -
+      file: diep-journey_image3_full.webp
+      thumb: diep-journey_image3_thumb.webp
+    -
+      file: diep-journey_image4_full.webp
+      thumb: diep-journey_image4_thumb.webp
+  download:
+    -
+      file: diep-journey-Windows.zip
+      platform: Windows
+      checksum: 304865f35c6781b89a3ea9ebd1223f41b8273083889e949924d8b8a951505571
+      size: 47725324
+-
+  project:
+    name: 'End of Signal – The Final Transmissions of Ksuz'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      * Navigate and click with Mouse
+      * Space for Dialogue
+    description: 'The player must investigate a series of lost spacecraft by steering a space probe and deciphering signals.'
+  team:
+    name: 'The Scholars of Ksuz (René)'
+    members:
+      - 'Anna Ludwig'
+      - 'Luka Mach'
+      - 'Leon Passecker'
+      - 'Lea Rubasch'
+  category: purists
+  winner: 'no'
+  headerimage: end-of-signal-the-final-transmissions-of-ksuz_header.webp
+  images:
+    -
+      file: end-of-signal-the-final-transmissions-of-ksuz_image1_full.webp
+      thumb: end-of-signal-the-final-transmissions-of-ksuz_image1_thumb.webp
+    -
+      file: end-of-signal-the-final-transmissions-of-ksuz_image2_full.webp
+      thumb: end-of-signal-the-final-transmissions-of-ksuz_image2_thumb.webp
+    -
+      file: end-of-signal-the-final-transmissions-of-ksuz_image3_full.webp
+      thumb: end-of-signal-the-final-transmissions-of-ksuz_image3_thumb.webp
+    -
+      file: end-of-signal-the-final-transmissions-of-ksuz_image4_full.webp
+      thumb: end-of-signal-the-final-transmissions-of-ksuz_image4_thumb.webp
+  download:
+    -
+      file: end-of-signal-the-final-transmissions-of-ksuz-Windows.zip
+      platform: Windows
+      checksum: a1e623a2a9d2d4912a2d7099764e9cd29f3444c4405778246852f0f0dcc67dd8
+      size: 58315037
+-
+  project:
+    name: InfiniCable
+    players: '1'
+    controls:
+      - keyboard
+    controls_text: |-
+      - WASD Movement
+      - Shift - Sprint
+      - E - Interact
+      - Spacebar - Jump
+      - WASD against a climbable wall - Climb
+    description: |-
+      Idea:
+
+      The main character wants to watch TV but it suddenly turns off. They notice a long cable from the TV going to the basement and decide to follow it as it may lead to why the TV isn't working. On the way to the end of the cable they encounter multiple riddles and obstacles.
+  team:
+    name: Elysion
+    members:
+      - 'Jonas Thürridl'
+      - 'Andreas Ensinger'
+      - 'Alexander Gruber'
+      - 'Mike Tarik Neumüller'
+      - 'Ryan Alves Batista da Luz'
+  category: purists
+  winner: 'no'
+  headerimage: infinicable_header.webp
+  images:
+    -
+      file: infinicable_image1_full.webp
+      thumb: infinicable_image1_thumb.webp
+    -
+      file: infinicable_image2_full.webp
+      thumb: infinicable_image2_thumb.webp
+    -
+      file: infinicable_image3_full.webp
+      thumb: infinicable_image3_thumb.webp
+    -
+      file: infinicable_image4_full.webp
+      thumb: infinicable_image4_thumb.webp
+  download:
+    -
+      file: infinicable-Windows.zip
+      platform: Windows
+      checksum: d0298ff63530f08a4ab86b1cb5ec9d277b4435d0c1edb2b8b0071f71569f1136
+      size: 39246959
+-
+  project:
+    name: 'Lost In Space'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      - Moving & clicking (holding) left mouse button
+      - SPACE, engine on
+      - G, helper key
+      - A, achievements
+
+      Open this link, play in fullscreen
+      https://precup.itch.io/lost-in-space
+    description: |-
+      An astronaut runs out of fuel in space without any signal and has to mine asteroids in order to get energy and get back home.
+
+      Play the game online at [precup.itch.io/lost-in-space](https://precup.itch.io/lost-in-space)!
+  team:
+    name: 'toppingless sandwich'
+    members:
+      - mali
+      - dave
+  category: pragmatists
+  winner: 'no'
+  headerimage: lost-in-space_header.webp
+  images:
+    -
+      file: lost-in-space_image1_full.webp
+      thumb: lost-in-space_image1_thumb.webp
+    -
+      file: lost-in-space_image2_full.webp
+      thumb: lost-in-space_image2_thumb.webp
+    -
+      file: lost-in-space_image3_full.webp
+      thumb: lost-in-space_image3_thumb.webp
+    -
+      file: lost-in-space_image4_full.webp
+      thumb: lost-in-space_image4_thumb.webp
+  download:
+    -
+      file: lost-in-space-Web.zip
+      platform: Web
+      checksum: f98d7cb7bea7688be8a9b31fc42ab9ff93cb90ad7611cdc296d95d76b8cdc34a
+      size: 640885
+-
+  project:
+    name: 'Lost Soul'
+    players: '1'
+    controls:
+      - keyboard
+      - gamepad
+    controls_text: |-
+      - WASD (Or controller) -> Walk
+      - Q or up key controller -> take control of body
+      - Space or bottom key controller -> interact (choose body or interact with soul)
+      - R -> Reset level
+
+      You want to activate your soul (flame), interact with it with a body.
+      And try to get to the next points until you are free.
+    description: |-
+      You are a soul ready to be reborn, but you got lost on the way.
+      Deep in the darkness you find a body and can control it, but be careful, you can only control bodies near you.
+      With the help of the soulless bodies, try to find a path / way to heaven or to your destined body.
+
+      Everything is made by human hand.
+      No assets or AI used.
+  team:
+    name: Sleepy
+    members:
+      - 'Markus Timotheus Strasser'
+  category: purists
+  winner: 'no'
+  headerimage: lost-soul_header.webp
+  images:
+    -
+      file: lost-soul_image1_full.webp
+      thumb: lost-soul_image1_thumb.webp
+    -
+      file: lost-soul_image2_full.webp
+      thumb: lost-soul_image2_thumb.webp
+    -
+      file: lost-soul_image3_full.webp
+      thumb: lost-soul_image3_thumb.webp
+    -
+      file: lost-soul_image4_full.webp
+      thumb: lost-soul_image4_thumb.webp
+  download:
+    -
+      file: lost-soul-Windows.zip
+      platform: Windows
+      checksum: cbc0b625f6afa010bab708e672360bbe1ef365056535e92b17bad87969d4e077
+      size: 39837095
+-
+  project:
+    name: 'On My Radar'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      Rhythm game controls: WASD
+      Progress through dialog: SPACE/LMB
+    description: |-
+      You, a snow bully driver in Greenland, spend your days trying to find rare metals for your exploitative company with a radar. Now they're doing layoffs, and you're stuck in your vehicle competing with a rival driver. Only one of you can keep the job – follow a week stuck alone together in a snowstorm.
+
+      *has 3 different endings!
+  team:
+    name: 'Arbeitsgruppe Schwul und Europäisch'
+    members:
+      - 'Rui Kremsmayr'
+      - 'Moritz Höll'
+      - 'Nadine Hilbert'
+      - 'Marsha Roscher'
+      - 'Ayana Adams'
+      - 'Mathias Achleitner'
+  category: purists
+  winner: 'no'
+  headerimage: on-my-radar_header.webp
+  images:
+    -
+      file: on-my-radar_image1_full.webp
+      thumb: on-my-radar_image1_thumb.webp
+    -
+      file: on-my-radar_image2_full.webp
+      thumb: on-my-radar_image2_thumb.webp
+    -
+      file: on-my-radar_image3_full.webp
+      thumb: on-my-radar_image3_thumb.webp
+    -
+      file: on-my-radar_image4_full.webp
+      thumb: on-my-radar_image4_thumb.webp
+  download:
+    -
+      file: on-my-radar-Linux.zip
+      platform: Linux
+      checksum: 149aa8a97408682792f32d984c7272386d6c4752252bf87ca7d97c30250ca189
+      size: 124637591
+    -
+      file: on-my-radar-Windows.zip
+      platform: Windows
+      checksum: a208b392dfe45c1415209a76112ca42ace272e08cfd71ea33c7dd8fa7fcc5481
+      size: 124244274
+-
+  project:
+    name: 'Pilz am Bau'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      **CAMERA**
+      Move: 'WASD'
+      Zoom: 'Mousewheel' or 'Q / E'
+      Pause: 'Esc'
+
+      The bottom right screen tells you which team is currently broadcasting from which room. Use the environment (like turning off lights or making loud noises) to disrupt or even stop them from broadcasting.
+      The bar on the far right tells you the public's current opinion - if it falls to 0, they will tear the house down and the mold with it. If it reaches the top, the TV crew will give up and probably die of lung poisoning (deservedly so)
+
+      !DISCLAIMER! This game contains light swearing and a lot of mold
+    description: |-
+      In a little house on the outskirts of town, there resides a peaceful, lovable mold which has taken residence all over the seemingly vacant building. 
+      Its peace is threatened when the local television crew seeks to expose the mold's presence to the public! Should they convince the people that the house is moldy, the community would tear it down and probably place a data-center or something in its stead.
+
+      The mold needs YOU to help interrupt the film crew's broadcast in order to stop them from showing the public just how moldy the house really is and save your little friend!
+  team:
+    name: 'Sluttermäuse Inc.'
+    members:
+      - 'Selina Behrens'
+      - 'Simone Feldbacher'
+      - 'Alexander Gärtner'
+      - 'Jess Neuburger'
+      - 'J.S. Schönbauer'
+      - 'Martin Siedler'
+  category: purists
+  winner: 'no'
+  headerimage: pilz-am-bau_header.webp
+  images:
+    -
+      file: pilz-am-bau_image1_full.webp
+      thumb: pilz-am-bau_image1_thumb.webp
+    -
+      file: pilz-am-bau_image2_full.webp
+      thumb: pilz-am-bau_image2_thumb.webp
+    -
+      file: pilz-am-bau_image3_full.webp
+      thumb: pilz-am-bau_image3_thumb.webp
+    -
+      file: pilz-am-bau_image4_full.webp
+      thumb: pilz-am-bau_image4_thumb.webp
+  download:
+    -
+      file: pilz-am-bau-Linux.zip
+      platform: Linux
+      checksum: 60795ecb13e83e41d7dfcbdbcc3d0d42d2ca5216214bf0348e5c91c3be1cfac0
+      size: 216775753
+    -
+      file: pilz-am-bau-Windows.zip
+      platform: Windows
+      checksum: 90e6ea3f281b2f00e839800c68b561af87c4d77ba3678ed8f0a2308c039546ae
+      size: 220152149
+-
+  project:
+    name: 'Please Reconnect'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      - **Move / look:** WASD or arrow keys / mouse
+      - **Sprint:** Shift
+      - **Jump:** Space (press again in mid-air with the antenna fully extended for a spring jump)
+      - **Crouch:** Hold Ctrl or C
+      - **Extend / retract antenna:** E / Q or mouse wheel up / down (hold for continuous travel)
+      - **Interact:** F (pick up, drop or deliver a battery, repair a tower, recover an old robot shell)
+      - **Plant / collect antenna:** T
+      - **Island map:** M
+      - **Replay / dismiss Juniper's last message:** J / Enter
+      - **Transmission log:** L (every Juniper line this run, newest first)
+      - **Abandon robot and deploy a new one:** Hold R
+      - **Reduce flicker:** G
+      - **Switch music arrangement:** B
+      - **Release / capture mouse:** Esc / left click
+      - **Screenshot:** F12 (HUD hidden) / Shift+F12 (with HUD)
+
+      Open `project.godot` in Godot 4.8 and press **F5**, or start an exported build. Choose **New Game** on the title screen to begin on the shore. **Continue** resumes from your last autosave.
+
+      - Follow the pier and jump across the containers to the lantern, then press **F** beside the smoking backpack to recover your antenna.
+      - When the picture turns to static, keep moving. Footsteps and directional beeps guide you: with a battery you hear the nearest unrepaired tower, and without one you hear the depot.
+      - Falling into deep water, touching live wires or getting hit by lightning cuts the feed. Hold **R** to deploy a new robot. Your old shells stay where they fell, and you can use them as steps.
+      - To shoo perched gulls off the antenna, lower it, or spin the robot in a full circle to fling them off.
+    description: |-
+      Your delivery boat crashes and you wake up as a small maintenance robot on the beach of a quiet resource island. The island has gone silent, and the humans on the main island are too afraid of the wild to come themselves. Juniper is a rookie operator who is filling in for her missing predecessor, Martha. She talks you through the job over the headset and keeps misnaming the goats, gulls and foxes she sees through your camera.
+
+      You see the island only through your own video feed. The farther you go from network coverage, the worse it gets: tearing, faded colour, static, and at zero signal no picture at all. Raise your telescopic antenna for a clearer feed, but watch out: it catches the wind, snags on beams, attracts perching gulls and draws lightning in the storm. You can also plant the antenna as a relay to reach into dead zones and power purple sockets.
+
+      To win, carry batteries from the depot to the Village, Windmill, Harbour and Summit towers, in any order, and repair all four. Every repair restores coverage across part of the island. When the network is back, you receive the final transmission and choose whether to stay on as the island's keeper.
+  team:
+    name: 'Dr. Christophs Psychiatrie für AI Psychosis'
+    members:
+      - 'Christoph Daxerer'
+      - 'Julian Schachinger'
+      - 'Bernhard Unterberger'
+      - 'Tim Plaimer'
+      - 'Patrick Wegerer'
+  category: pilots
+  winner: 'no'
+  headerimage: please-reconnect_header.webp
+  images:
+    -
+      file: please-reconnect_image1_full.webp
+      thumb: please-reconnect_image1_thumb.webp
+    -
+      file: please-reconnect_image2_full.webp
+      thumb: please-reconnect_image2_thumb.webp
+    -
+      file: please-reconnect_image3_full.webp
+      thumb: please-reconnect_image3_thumb.webp
+    -
+      file: please-reconnect_image4_full.webp
+      thumb: please-reconnect_image4_thumb.webp
+  download:
+    -
+      file: please-reconnect-Linux.zip
+      platform: Linux
+      checksum: 5987d6c006547865ba4815c3617c13e2c76f9a868c649ff8206954259a220000
+      size: 51786921
+    -
+      file: please-reconnect-macOS.zip
+      platform: macOS
+      checksum: a8944d8fa9be535318ceb9427e3a2e1ad72ff77226c8936882051f652a8cb4e3
+      size: 80030070
+    -
+      file: please-reconnect-Windows.zip
+      platform: Windows
+      checksum: 2873b456ff81d399795981d6cd13087417a66ec964f81d4219f2bbe902527aa3
+      size: 58935045
+-
+  project:
+    name: 'Radio Silence'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      Movement: WASD
+      Sprint: Shift
+      Look around: Mouse
+      Interact: E
+      Throw: Q
+      Flashlight: F
+
+      Collect stuff from the ground and throw it in the boxes next to the buildings to repair the satellite.
+    description: |-
+      You work at "Guardpost", a government facility to surveil and process signals from outer space in order to search for Alien activity. One cold evening 4 of the satellites have a fallout and unfortunately the ATV is broken, therefore you must go and fix them. 
+      After the final repair, you hear Gleep Glorp noises...
+  team:
+    name: 'Team Edward'
+    members:
+      - 'Florian Beckerle'
+      - 'Stefan Freinschlag'
+      - 'Lorenz Haas'
+      - 'Eva Springl'
+  category: purists
+  winner: 'no'
+  headerimage: radio-silence_header.webp
+  images:
+    -
+      file: radio-silence_image1_full.webp
+      thumb: radio-silence_image1_thumb.webp
+    -
+      file: radio-silence_image2_full.webp
+      thumb: radio-silence_image2_thumb.webp
+    -
+      file: radio-silence_image3_full.webp
+      thumb: radio-silence_image3_thumb.webp
+    -
+      file: radio-silence_image4_full.webp
+      thumb: radio-silence_image4_thumb.webp
+  download:
+    -
+      file: radio-silence-Windows.zip
+      platform: Windows
+      checksum: 39734976d578f54f75553513dee68f10f91cc8da8c53618933239bae5ff83475
+      size: 88958127
+-
+  project:
+    name: Rudyation
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      - WASD: Move Santa
+      - Space: Dash
+      - Left-Click: Shoot Gun
+      - Right-Click: Shoot Cryo Gun (if enabled)
+
+      Shoot down enemies that try to reach the signal ovens. Survive all the waves to win. Defeat the Grinch.
+    description: "Santa has been ambushed by the Grinch! During all the chaos, Rudolph the Red-Nosed Reindeer has been captured... It's up to Santa to recover Rudolph by using his signal ovens to track Rudolph down. Do not let any evil monsters destroy the ovens!"
+  team:
+    name: "Santa's Reindeers"
+    members:
+      - 'Angbeen Azeem'
+      - 'Gustavo Lindenberg Pacheco'
+      - 'Martin Prommegger'
+      - 'Micah Heart Inkwell'
+      - 'Zoe McFife'
+  category: purists
+  winner: 'no'
+  headerimage: rudyation_header.webp
+  images:
+    -
+      file: rudyation_image1_full.webp
+      thumb: rudyation_image1_thumb.webp
+    -
+      file: rudyation_image2_full.webp
+      thumb: rudyation_image2_thumb.webp
+    -
+      file: rudyation_image3_full.webp
+      thumb: rudyation_image3_thumb.webp
+    -
+      file: rudyation_image4_full.webp
+      thumb: rudyation_image4_thumb.webp
+  download:
+    -
+      file: rudyation-Linux.zip
+      platform: Linux
+      checksum: e84565f137c2727ef6d958ee825692c647b61238190b5541e21b2893f9901f1c
+      size: 51841681
+    -
+      file: rudyation-Windows.zip
+      platform: Windows
+      checksum: ef36d86f650dc019703866744e77c2f2bac45fbc6d904d476e711e40f5aa1552
+      size: 56071980
+-
+  project:
+    name: SackDÖÖMer
+    players: '2'
+    controls:
+      - keyboard
+    controls_text: |-
+      Both players share a keyboard. Press `Esc` to pause.
+
+      ### Player 1
+
+      Pick your fighter with `W` and `S`. Press `G` to ready up, then press it again to lock in your delay.
+
+      Move through the maze with `WASD`. Hold `G` to aim and press `H` to throw the ball.
+
+      **In a fight**
+
+      - Move with `A` and `D`, jump with `W` and duck with `S`.
+      - Press `G` for a light punch or `H` for a heavy one.
+      - Press `B` for a light kick or `N` for a heavy one.
+      - Hold `V` to block.
+      - Press `J` to use your special when the meter is full.
+
+      ### Player 2 (arrow keys and numpad)
+
+      Pick your fighter with `↑` and `↓`. Press `7` on the numpad to ready up, then press it again to lock in your delay.
+
+      Move through the maze with the arrow keys. Hold `7` to aim and press `8` to throw the ball.
+
+      **In a fight**
+
+      - Move with `←` and `→`, jump with `↑` and duck with `↓`.
+      - Press `7` for a light punch or `8` for a heavy one.
+      - Press `4` for a light kick or `5` for a heavy one.
+      - Hold `1` to block.
+      - Press `9` to use your special when the meter is full.
+
+      Grab a friend and a keyboard with a numpad. Select **New Game**, pick your fighters and ready up.
+
+      You have 5 seconds to lock in your delay. Aim for 0 ms, or go for 500 ms on purpose and try to grab the Latency Swap buff to make it your opponent’s problem.
+    description: |-
+      Local 2-player combat game. A game lasts up to 3 rounds. First player to win 2 rounds wins the game.
+
+      Each round has 3 phases.
+
+      1. **Latency determination** - Each player plays a minigame to determine their input lag for the fight.
+      2. **Scavenge** - Both players run through a maze and collect buffs. Hit the other player with the ball to start the fight and steal one of their buffs.
+      3. **FIGHT** - The players duke it out. Winner takes the round.
+  team:
+    name: Sackgooner
+    members:
+      - 'Roman Groiss'
+      - 'Neo Theißl'
+      - 'Theresa Ebner'
+  category: pilots
+  winner: 'no'
+  headerimage: sackdoomer_header.webp
+  images:
+    -
+      file: sackdoomer_image1_full.webp
+      thumb: sackdoomer_image1_thumb.webp
+    -
+      file: sackdoomer_image2_full.webp
+      thumb: sackdoomer_image2_thumb.webp
+    -
+      file: sackdoomer_image3_full.webp
+      thumb: sackdoomer_image3_thumb.webp
+    -
+      file: sackdoomer_image4_full.webp
+      thumb: sackdoomer_image4_thumb.webp
+    -
+      file: sackdoomer_image5_full.webp
+      thumb: sackdoomer_image5_thumb.webp
+    -
+      file: sackdoomer_image6_full.webp
+      thumb: sackdoomer_image6_thumb.webp
+    -
+      file: sackdoomer_image7_full.webp
+      thumb: sackdoomer_image7_thumb.webp
+    -
+      file: sackdoomer_image8_full.webp
+      thumb: sackdoomer_image8_thumb.webp
+  download:
+    -
+      file: sackdoomer-macOS.zip
+      platform: macOS
+      checksum: 1f1aeb519503229ae1ad86c8ac6e012977ad6dec8b23a3a48f09d54563f4c0cd
+      size: 81888261
+    -
+      file: sackdoomer-Web.zip
+      platform: Web
+      checksum: ade56b08da3b5bc7f8260df2ab2869a3d2a34bfaa4c4d33d9de5f28826f62a50
+      size: 32572285
+    -
+      file: sackdoomer-Windows.zip
+      platform: Windows
+      checksum: 0e74fd4ca6a66a9daf15caa118bf641653d068d66fddb056a961d245c0620f20
+      size: 60014267
+-
+  project:
+    name: 'South Hagenberg: The Premature Disconnection'
+    players: '1'
+    controls:
+      - mouse
+    controls_text: |-
+      - Mouse
+          - Right Click (Move Characters)
+          - Left Click (Interact)
+
+      - ALT F4 (Quit Game)
+
+      Play with your mouse.
+      Press right click to move to the selected destination.
+      Press left click on a character to select it, press somewhere else to deselect it.
+      You can swap the selected characters through scrolling.
+      When you have selected a character you can make it interact with some objects.
+
+      Try to figure out what caused the issue at hand in the game and click your way through the story.
+      To quit the game, press ALT F4.
+    description: |-
+      The Wifi in South Hagenberg went offline again. What caused this!?
+      Try to solve the mystery and turn the wifi on again.
+  team:
+    name: 'Bremer Stadtmusikanten'
+    members:
+      - 'Thomas Scherleithner'
+      - 'Julian Stögmüller'
+      - 'Julian Brunner'
+      - 'Lena Schweighofer'
+  category: pragmatists
+  winner: 'no'
+  headerimage: south-hagenberg-the-premature-disconnection_header.webp
+  images:
+    -
+      file: south-hagenberg-the-premature-disconnection_image1_full.webp
+      thumb: south-hagenberg-the-premature-disconnection_image1_thumb.webp
+    -
+      file: south-hagenberg-the-premature-disconnection_image2_full.webp
+      thumb: south-hagenberg-the-premature-disconnection_image2_thumb.webp
+    -
+      file: south-hagenberg-the-premature-disconnection_image3_full.webp
+      thumb: south-hagenberg-the-premature-disconnection_image3_thumb.webp
+    -
+      file: south-hagenberg-the-premature-disconnection_image4_full.webp
+      thumb: south-hagenberg-the-premature-disconnection_image4_thumb.webp
+  download:
+    -
+      file: south-hagenberg-the-premature-disconnection-Windows.zip
+      platform: Windows
+      checksum: ab1f4b819043900e404f5c494580461a2c9b52d9d0afe9f825a86272f5b01880
+      size: 150277394
+-
+  project:
+    name: Spacebyte
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      - WASD: Forward, Left, Back, Right
+      - Tab: Map (Scribble via Mouse Down)
+      - E: Interact with objects
+
+      Download the Windows build and launch the exe. Everything should work just fine I hope. Good luck. Tutorial included in the game, however good luck with the complexity.
+    description: 'You wake up in a very old and crappy space vessel. You try to navigate yourself through it. You try to do the best you can with what you have, reuse scrap, build connections, lose connections & more.'
+  team:
+    name: Macrohard
+    members:
+      - 'Faris Lehner'
+      - 'Max Hartner'
+  category: purists
+  winner: 'no'
+  headerimage: spacebyte_header.webp
+  images:
+    -
+      file: spacebyte_image1_full.webp
+      thumb: spacebyte_image1_thumb.webp
+    -
+      file: spacebyte_image2_full.webp
+      thumb: spacebyte_image2_thumb.webp
+    -
+      file: spacebyte_image3_full.webp
+      thumb: spacebyte_image3_thumb.webp
+    -
+      file: spacebyte_image4_full.webp
+      thumb: spacebyte_image4_thumb.webp
+  download:
+    -
+      file: spacebyte-Linux.zip
+      platform: Linux
+      checksum: fb765ab45591a3df0a5bfdc611d93865dda88765ad27c4fd04e78c9a5344ebef
+      size: 48699278
+    -
+      file: spacebyte-macOS.zip
+      platform: macOS
+      checksum: 24cb3cc35f5449129dff375354b3b39f2e036740e167d5b251e49c258a38ea48
+      size: 77278596
+    -
+      file: spacebyte-Windows.zip
+      platform: Windows
+      checksum: eded85863253208214361c4910ed0e73e021a2af38615d1227c06cbb331ffcad
+      size: 54656132
+-
+  project:
+    name: 'Squid Pro Quo'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      - **Movement:** WASD
+      - **Interact:** E
+      - **Toggle Light:** F
+      - **Look:** Mouse
+    description: |-
+      You are Dr. Nicolas Trench, a deep-sea researcher aboard the *Leviathan 3*, a state-of-the-art research submarine sent to explore the darkest depths of the ocean.
+
+      But your expedition takes a terrifying turn. While descending into the abyss to collect research samples, a colossal creature emerges from the darkness. A giant squid attacks your submarine, leaving it critically damaged and sending you spiralling towards the ocean floor.
+
+      Stranded thousands of metres beneath the surface, cut off from the outside world, you are left with nothing but your portable sonar and your high-tech Abyss Suit. Your only hope is to explore the surrounding seabed, recover the missing parts, repair your submarine and re-establish contact with the mainland.
+
+      But the deeper you venture, the more you realise that the ocean is hiding things far worse than you could have imagined. Your sonar can reveal what lurks beyond your vision, but it cannot tell you what is watching you. Every signal could be a sign of life. Every shadow could be something waiting.
+
+      Down here, the darkness isn't just empty.
+      **And you are not alone!**
+  team:
+    name: 'Bug Busters'
+    members:
+      - 'David Gölzner'
+      - 'Kilian Wagner'
+      - 'Robert Schmied'
+      - 'Dominik Höftberger'
+      - 'Florian Riss'
+      - 'Armin Riederich'
+  category: pragmatists
+  winner: 'no'
+  headerimage: squid-pro-quo_header.webp
+  images:
+    -
+      file: squid-pro-quo_image1_full.webp
+      thumb: squid-pro-quo_image1_thumb.webp
+    -
+      file: squid-pro-quo_image2_full.webp
+      thumb: squid-pro-quo_image2_thumb.webp
+    -
+      file: squid-pro-quo_image3_full.webp
+      thumb: squid-pro-quo_image3_thumb.webp
+    -
+      file: squid-pro-quo_image4_full.webp
+      thumb: squid-pro-quo_image4_thumb.webp
+    -
+      file: squid-pro-quo_image5_full.webp
+      thumb: squid-pro-quo_image5_thumb.webp
+    -
+      file: squid-pro-quo_image6_full.webp
+      thumb: squid-pro-quo_image6_thumb.webp
+  download:
+    -
+      file: squid-pro-quo-Windows.zip
+      platform: Windows
+      checksum: 9f315109364efd926fcb08244c885a0f8858366c17303ac060e6f181cc57a688
+      size: 342833398
+-
+  project:
+    name: 'The Enigma Signal'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      Game is made for PC, specifically Windows PCs
+
+      - WASD - movement. Both in the cockpit and when piloting the mining drone
+      - Mouse - look around
+      - Left-click / E - interact
+      - Left-click - fire the mining laser to mine rocks
+      - X - skip all tutorials when you replay the game
+    description: |-
+      Long ago we received a mysterious signal from deep within the galaxy. The player is now aboard a spaceship, travelling from planet to planet, scanning it until they find the exact match.
+
+      This is a rogue-like survival & resource-management game, where the player must mine asteroids, keep up time-consuming machines and fend off monsters all in the quest to locate the origin of the Enigma Signal. This game has a full tutorial and a story ending. The game makes use of modules that the player can salvage from ancient shipwrecks and place in their own ship, as well as upgrades their equipment to fend off stronger areas. Had lots of fun with this game.
+
+      Arrive at a planet, scan it, collect enough fuel to heat up the warp drive and go to the next planet.
+  team:
+    name: MateussDev
+    members:
+      - 'Matvei Okhrimenko'
+  category: purists
+  winner: 'no'
+  headerimage: the-enigma-signal_header.webp
+  images:
+    -
+      file: the-enigma-signal_image1_full.webp
+      thumb: the-enigma-signal_image1_thumb.webp
+    -
+      file: the-enigma-signal_image2_full.webp
+      thumb: the-enigma-signal_image2_thumb.webp
+    -
+      file: the-enigma-signal_image3_full.webp
+      thumb: the-enigma-signal_image3_thumb.webp
+    -
+      file: the-enigma-signal_image4_full.webp
+      thumb: the-enigma-signal_image4_thumb.webp
+    -
+      file: the-enigma-signal_image5_full.webp
+      thumb: the-enigma-signal_image5_thumb.webp
+    -
+      file: the-enigma-signal_image6_full.webp
+      thumb: the-enigma-signal_image6_thumb.webp
+    -
+      file: the-enigma-signal_image7_full.webp
+      thumb: the-enigma-signal_image7_thumb.webp
+  download:
+    -
+      file: the-enigma-signal-Windows.zip
+      platform: Windows
+      checksum: 452af3ca64df0c10f35efd3aa70d1695ebb177fd4942e5c041f8773195fb5ba6
+      size: 428193929
+-
+  project:
+    name: 'The Sandstorm'
+    players: '2'
+    controls:
+      - keyboard
+      - gamepad
+    controls_text: |-
+      - Keyboard: WASD (first input to join, afterwards to move).
+      - Gamepad: Face Buttons (YXAB) to join.
+      - Gamepad: Left Stick to move (after joining).
+
+      Press any button to start the intro cutscene from the title-screen or the outro-cutscene from the end-screen.
+      Alt+F4 to quit the game after the outro-cutscene stops. There is no quit button.
+    description: |-
+      A Local 2-Player Puzzle game set in a post-apocalyptic future where a devastating sandstorm has caused the FH Hagenberg Wifi to malfunction (again).
+      The players must reconnect the electrical connections throughout the building without moving too far apart from one another.
+  team:
+    name: '🐟 Die Feuchten Arbeitslosen Spezifischen Spezifische 🐟'
+    members:
+      - Wapler
+      - 'Fat Pigeon'
+      - LostKar
+      - Pfaffenheimer
+  category: pragmatists
+  winner: 'no'
+  headerimage: the-sandstorm_header.webp
+  images:
+    -
+      file: the-sandstorm_image1_full.webp
+      thumb: the-sandstorm_image1_thumb.webp
+    -
+      file: the-sandstorm_image2_full.webp
+      thumb: the-sandstorm_image2_thumb.webp
+    -
+      file: the-sandstorm_image3_full.webp
+      thumb: the-sandstorm_image3_thumb.webp
+    -
+      file: the-sandstorm_image4_full.webp
+      thumb: the-sandstorm_image4_thumb.webp
+  download:
+    -
+      file: the-sandstorm-Windows.zip
+      platform: Windows
+      checksum: 89dc5e6295ba02d0c36a3b1a7054f12ef85165ccb4471049bd5e03f026ae9d7b
+      size: 186817677
+-
+  project:
+    name: 'Uranium Diver'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+      - gamepad
+    controls_text: |-
+      | Action        | Mouse and Keyboard | Controller                   |
+      | ------------- | ------------------ | ---------------------------- |
+      | Turn Left     | A / Left Arrow     | Left Stick / D-Pad Left      |
+      | Turn Right    | D / Right Arrow    | Left Stick / D-Pad Right     |
+      | Boost Up      | Space              | Left Trigger                 |
+      | Boost Forward | Shift              | Right Trigger                |
+      | Lights        | F                  | Y (Xbox) / Triangle (PS)     |
+      | Sonar         | Left Mouse Button  | Right Stick                  |
+      | Undock        | Click "Undock"     | Start (Xbox) / Options (PS)  |
+    description: |-
+      You play as a little submarine that is tasked with collecting uranium from the sea floor.
+      The water is home to dangerous animals and other hazards!
+      The mothership provides recharging, repairs and upgrades so you can go even deeper.
+  team:
+    name: SpeedMann
+    members:
+      - 'Michael Wachlhofer'
+  category: pragmatists
+  winner: 'no'
+  headerimage: uranium-diver_header.webp
+  images:
+    -
+      file: uranium-diver_image1_full.webp
+      thumb: uranium-diver_image1_thumb.webp
+    -
+      file: uranium-diver_image2_full.webp
+      thumb: uranium-diver_image2_thumb.webp
+    -
+      file: uranium-diver_image3_full.webp
+      thumb: uranium-diver_image3_thumb.webp
+    -
+      file: uranium-diver_image4_full.webp
+      thumb: uranium-diver_image4_thumb.webp
+    -
+      file: uranium-diver_image5_full.webp
+      thumb: uranium-diver_image5_thumb.webp
+    -
+      file: uranium-diver_image6_full.webp
+      thumb: uranium-diver_image6_thumb.webp
+    -
+      file: uranium-diver_image7_full.webp
+      thumb: uranium-diver_image7_thumb.webp
+  download:
+    -
+      file: uranium-diver-Linux.zip
+      platform: Linux
+      checksum: cd577be7733fa1061414d54bc7bfe8e033c13ce5cc6ee139fb6b36aefc32cf1a
+      size: 65038419
+    -
+      file: uranium-diver-Windows.zip
+      platform: Windows
+      checksum: fe0692cc8daf7d0390078e9235742bfd201ee1f347698f2979a8be0c8cc6489b
+      size: 78785313

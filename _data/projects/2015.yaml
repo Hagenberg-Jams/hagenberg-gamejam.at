@@ -42,6 +42,7 @@
       file: christmaschaos.zip
       platform: Windows
       checksum: 85b5132b6e39d821fb567044daba3fecb8f95907b8b7e5c49847939413b3cff4
+      size: 62182176
 -
   project:
     name: 'Fuck Yeah, Bullets'
@@ -76,10 +77,12 @@
       file: fuckyeahbulletsWin.zip
       platform: Windows
       checksum: 4882ec2e16757c0721a6cbafc1fe8730c237f2634ebc16bc6fdb7522c9d13023
+      size: 16876565
     -
       file: fuckyeahbulletsMac.zip
       platform: macOS
       checksum: 61a2625b416665414f2783fbfee0d2013de25fcc3f05b98cf22e1358038fdaf3
+      size: 28346309
 -
   project:
     name: 'Lanner die Waldfee'
@@ -120,6 +123,7 @@
       file: lannerdiewaldfee.zip
       platform: Windows
       checksum: a71c39b4ccb8a7f5d7a8317da9c26595897c0f5ff4b6e7f3f8f83b11d2010ee2
+      size: 55017991
 -
   project:
     name: 'Magnomaster 3000'
@@ -163,6 +167,7 @@
       file: magnomaster3000.zip
       platform: Windows
       checksum: a7d376f0040feff8703aef2ff06c63b87a109697cfb83404519f645f362acba8
+      size: 45362998
 -
   project:
     name: 'Notwendiges Übel'
@@ -203,6 +208,7 @@
       file: notwendigesuebel.zip
       platform: Windows
       checksum: 58d2b4f6fcf7862620c8e6a631ebb6676edbf367a5401dad8fcd9dd9d4af170f
+      size: 62810676
 -
   project:
     name: 'One Push-Men'
@@ -241,6 +247,7 @@
       file: onepushmen.zip
       platform: Windows
       checksum: c5daf72b46d4494ca2499f5993346df4f73090fa4fca09714d2f314cb7eb10a1
+      size: 15623500
 -
   project:
     name: 'Power Switch'
@@ -290,6 +297,7 @@
       file: powerswitch.zip
       platform: Windows
       checksum: 6247e68f524692d91c5697c165720a41b2655f1a442fcbb7c69b69836ac41f0d
+      size: 23051317
 -
   project:
     name: 'Super Elemental Fighters'
@@ -324,8 +332,15 @@
       thumb: superelementalfighters_image4_thumb.webp
   download:
     -
-      file: superelementalfighters.zip
+      file: superelementalfightersWin.zip
       platform: Windows
+      checksum: 65462ec3c9fa37c1e4dc9bb7cff43a13c877b7560c734b9779242491540bf100
+      size: 47122263
+    -
+      file: superelementalfightersMac.zip
+      platform: macOS
+      checksum: 156c014b2c4704a714c52158a0519bdc698d05655e0bd6baddabd83d8a620a6c
+      size: 16726312
 -
   project:
     name: 'The Legend of Journey'
@@ -363,6 +378,7 @@
       file: thelegendofjourney.zip
       platform: Windows
       checksum: 90f407381e60eff0aa1e61e77ebe07452cf450aefe0887774534e2caeecb2d3d
+      size: 51510164
 -
   project:
     name: 'We Heart Mom'
@@ -404,3 +420,4 @@
       file: weheartmom.zip
       platform: Windows
       checksum: 322c014aef2fc417fc0bfdcd7765dabf2cd01c11c5d7d9a4d04d60dd527990d8
+      size: 11019315

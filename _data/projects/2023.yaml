@@ -35,14 +35,17 @@
       file: barnaby-b-brixtonWin.zip
       platform: Windows
       checksum: 794409658c64d8f8094bf4f24928b940fd071886a43cabd18dc0218d0b1e54cb
+      size: 41754047
     -
       file: barnaby-b-brixtonMac.zip
       platform: macOS
       checksum: 8bcdbad1eb87df6ff807cbb4a67bcc47ed5997099199d2ca56f9d647a5bf5735
+      size: 64878193
     -
       file: barnaby-b-brixtonLinux.zip
       platform: Linux
       checksum: bcf14136e38ea6fe060f5f003aae704eb7b8b8b4b29770786bd5cfe3b19442f1
+      size: 38765167
 -
   project:
     name: 'Broomba Brawl'
@@ -76,6 +79,7 @@
       file: broombabrawl.zip
       platform: Windows
       checksum: 0cd48dfea112cd3180712661ca67a472fe2dc9a947904507264ec2792733d367
+      size: 28964159
 -
   project:
     name: 'Cognitive Conflict'
@@ -111,6 +115,7 @@
       file: cognitiveconflict.zip
       platform: Windows
       checksum: 853d66b72ab2712447537671ad4f0258fccb7a222772f7fb046f7b543e14eb61
+      size: 790293739
 -
   project:
     name: 'Cyberprincess: Scheils Revenge'
@@ -148,10 +153,12 @@
       file: cyberprincessWin.zip
       platform: Windows
       checksum: e8bb3b97ba4236f3dc5d3c4c5656ec988ad0706d2c76f542b59ef8da3c206ffb
+      size: 351540528
     -
       file: cyberprincessMac.zip
       platform: macOS
       checksum: 2918c4aec9d8465ea644322a55b9402563bcb43e1e464429d981550c97317da6
+      size: 224794598
 -
   project:
     name: 'Factory Reset'
@@ -188,6 +195,7 @@
       file: factoryreset.zip
       platform: Windows
       checksum: 204ec0d02c47a1e223dbe948ebdfe93a2df7fe48441d9d4a26e5805a015640e7
+      size: 554113200
 -
   project:
     name: 'Felis ex Machina'
@@ -223,10 +231,12 @@
       file: felisexmachinaWin.zip
       platform: Windows
       checksum: 3ca1c37f695832b83c4ab73eb356c79dcef92539dfa05b7345e9536ac2f8de06
+      size: 34353556
     -
       file: felisexmachinaMac.zip
       platform: macOS
       checksum: f24fff2616d86a87e1903b299d6731d17d957916dd1c4973deee1648d46a3fd0
+      size: 44503144
 -
   project:
     name: 'Fight until the Ente'
@@ -261,6 +271,7 @@
       file: fightuntiltheente.zip
       platform: Windows
       checksum: 3473f3df4a08b7dee64f49f4cc4544e347eb4651ff47b89a30b095d327213528
+      size: 36275561
 -
   project:
     name: Game
@@ -298,6 +309,7 @@
       file: game.zip
       platform: Windows
       checksum: db74fb4c7d545e188d67f99598583a1f204c6a4cd5e342df62386a8a582c7ac1
+      size: 38866067
 -
   project:
     name: "Gyralf's Adventure"
@@ -334,6 +346,7 @@
       file: gyralfsadventure.zip
       platform: Windows
       checksum: 358654eff8c642ecb4998f1a41cad89b3a519cf63d86579428854a3aeae1a4a7
+      size: 55901150
 -
   project:
     name: 'Kyl vs. The Mean Dance Machine'
@@ -371,10 +384,12 @@
       file: kylvsthemeandancemachineWin.zip
       platform: Windows
       checksum: 87e1e0d51ac28b72261ade75ed009cc6450d7067aa3d516159b28e1dba95d1dc
+      size: 65347565
     -
       file: kylvsthemeandancemachineMac.zip
       platform: macOS
       checksum: f103c9376b5d9a9ea99d3b8102d680cd3954e6b6ccef9a9874ce55c7a8691054
+      size: 77197666
 -
   project:
     name: M/M
@@ -412,6 +427,7 @@
       file: m-m.zip
       platform: Windows
       checksum: d09e46cada23afa24c65f057879684b2fcfe7e1fece3ca6e7e6a1089bc14d95a
+      size: 34505614
 -
   project:
     name: Mean_Machine.exe
@@ -447,10 +463,12 @@
       file: mean-machine-exeWin.zip
       platform: Windows
       checksum: b1ac415d75e2908a7be66892200f185e8155b899443d22e940ec1c149cd12a9d
+      size: 641321170
     -
       file: mean-machine-exeMac.zip
       platform: macOS
       checksum: ea6487e9607ad50bd348299e358c923bc354bbb76749ae7475e49b9c92ab8dba
+      size: 558203271
 -
   project:
     name: 'MIEN MECHONI'
@@ -486,6 +504,7 @@
       file: mienmechoni.zip
       platform: Windows
       checksum: 805342e05c7aa8fcb6ab84f1a2acda3bb0458d5df6cb77bf1c14d54732a789a1
+      size: 35721528
 -
   project:
     name: Postlair
@@ -524,6 +543,7 @@
       file: postlair.zip
       platform: Windows
       checksum: 1ed56fd931aadf5bd29829e7f4f99de65c854f72ac6dcac0399896d8bc4a08be
+      size: 272683896
 -
   project:
     name: RobXMas
@@ -561,10 +581,12 @@
       file: robxmasWin.zip
       platform: Windows
       checksum: a711ad6c90b0ef826a7a71c2a4d24db162d91f239f62987f0756ba0ae130b572
+      size: 215720995
     -
       file: robxmasMac.zip
       platform: macOS
       checksum: e047eac8628ffacabef1fb1c1486caa39e49de116ca81486339800453e8af7ae
+      size: 228533657
 -
   project:
     name: "Roomba's Revenge"
@@ -578,15 +600,22 @@
       For more games and maybe an updated version of the game, please check out the portfolio of [danielk0703](https://danielk0703.itch.io/).
       For more amazing music please check out the YouTube channel of our audio engineer [CyberFreak44](https://www.youtube.com/@cyberfreak44music).
       For more great artworks and models, check out the ArtStation profile of [Milenia](https://www.artstation.com/milenia).
-    controls_text: "Move - WASD or Arrow Keys\nDash - Shift Key\nLook Around - Move Mouse to rotate\nZoom - Mouse Wheel\nInteract and Destroy - E or F Keys\nDrop Item - Q Key\nPause - ESC"
+    controls_text: |-
+      Move - WASD or Arrow Keys
+      Dash - Shift Key
+      Look Around - Move Mouse to rotate
+      Zoom - Mouse Wheel
+      Interact and Destroy - E or F Keys
+      Drop Item - Q Key
+      Pause - ESC
   team:
     name: VoidSupport
     members:
       - 'Brenden Grace'
-      - 'CyberFreak44'
-      - 'Danielk0703'
-      - 'Milenia'
-      - 'TheGamblingMan'
+      - CyberFreak44
+      - Danielk0703
+      - Milenia
+      - TheGamblingMan
   winner: 'no'
   headerimage: roombasrevenge_header.webp
   images:
@@ -607,6 +636,7 @@
       file: roombasrevenge.zip
       platform: Windows
       checksum: 6d246674e0fceb554b210270b7a8c17310106d16e96d968591c1274cae60e630
+      size: 38146820
 -
   project:
     name: 'Salty Robots'
@@ -642,6 +672,7 @@
       file: saltyrobots.zip
       platform: Windows
       checksum: b649c977fe5b3a747a7dff13bc81d48de9d6b147459ab953a6eb64293b7fa8ff
+      size: 44267695
 -
   project:
     name: SteelPunk
@@ -679,6 +710,7 @@
       file: steelpunk.zip
       platform: Windows
       checksum: 143ec70427c042f5a93bdc8297d983895f74e762aaa2d385ab29dafdb1d5a642
+      size: 63753409
 -
   project:
     name: 'Tunder Muffin GmbH'
@@ -712,6 +744,7 @@
       file: tundermuffingmbh.zip
       platform: Windows
       checksum: 4d1b9071c29f9f338cd723deadfd57d6abf6eafc8f699bbc1106a8bf5dca8c29
+      size: 48546960
 -
   project:
     name: 'Turbo Waddle'
@@ -744,3 +777,4 @@
       file: turbowaddle.zip
       platform: Windows
       checksum: 8e5166ba7bc0bfc67d2c5abe6881f367c12814cbad55f01f32646e22778d007a
+      size: 269439455

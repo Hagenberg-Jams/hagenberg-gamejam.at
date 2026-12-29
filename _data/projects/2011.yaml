@@ -36,6 +36,7 @@
       file: dude-hit-space-to-play-Windows.zip
       platform: Windows
       checksum: b2be0b276ceb99bd53b5f3fce2c6eb8da06d62abbef683bea97bb4d80dce80c5
+      size: 16428367
 -
   project:
     name: "Dude, where's my super powers?!"
@@ -70,6 +71,7 @@
       file: dude-wheres-my-super-powers-Windows.zip
       platform: Windows
       checksum: ff7ddf8de6b8a3c5d7f93c6afe3ce4ac8835a7deda8f5825730ad97bc445b383
+      size: 17865833
 -
   project:
     name: Herocraft
@@ -114,6 +116,7 @@
       file: herocraft-Web.zip
       platform: Web
       checksum: 7c2d65651f4ac1f124b12e0f73b26f0382f5f72cf97fee21a2be2cbcdad10c05
+      size: 1648797
 -
   project:
     name: SP4WN
@@ -152,6 +155,7 @@
       file: sp4wn-Windows.zip
       platform: Windows
       checksum: 5bebc03e98cff1bf453a67761cbd056bd662d9565ef3807b6825ba809cf54b52
+      size: 14179212
 -
   project:
     name: 'Super Hangover'
@@ -185,6 +189,7 @@
       file: super-hangover-Windows.zip
       platform: Windows
       checksum: 5f9b28044bb59e53cf8cdf3468eb2a70aca3dc81a4d4c5dfc49af410dfec432e
+      size: 6798902
 -
   project:
     name: 'The Holy Hangover'
@@ -219,6 +224,7 @@
       file: the-holy-hangover-Windows.zip
       platform: Windows
       checksum: 9ffb51cdfe33f91fd6c45663b8aefc77ef7d3d8838af5ff53e9aae99533cf369
+      size: 38672900
 -
   project:
     name: Winterfest
@@ -253,7 +259,9 @@
       file: winterfest-Windows.zip
       platform: Windows
       checksum: 088198f5fbe53b389eedc6b1089bf37a809e1598028410f08346d66a21e0ae88
+      size: 32668868
     -
       file: winterfest-macOS.zip
       platform: macOS
       checksum: ae9fa7a93ef4a1ea8dfe407f78b7e0128748372dc5446b35b2d30f4e1f899e6c
+      size: 33312622
