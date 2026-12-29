@@ -353,6 +353,53 @@
       checksum: f51d86c3b7eb6da2b231b2c4368303e01cdf8a85541ce3d5c90790aabd459724
 -
   project:
+    name: InfiniCable
+    players: '1'
+    controls:
+      - keyboard
+    controls_text: |-
+      - WASD Movement
+      - Shift - Sprint
+      - E - Interact
+      - Spacebar - Jump
+      - WASD against a climbable wall - Climb
+
+      Game is unplayable, except in Godot Engine 4.8
+    description: |-
+      Idea:
+
+      The main character wants to watch TV but it suddenly turns off. They noticed a long cable from the TV going to the basement and decided to follow it as it may lead to why the TV isn't working. On the way to the end of the cable they encounter multiple riddles and obstacles.
+  team:
+    name: Elysion
+    members:
+      - 'Jonas Thürridl'
+      - 'Andreas Ensinger'
+      - 'Alexander Gruber'
+      - 'Mike Tarik Neumüller'
+      - 'Ryan Alves Batista da Luz'
+  category: purists
+  winner: 'no'
+  headerimage: infinicable_header.webp
+  images:
+    -
+      file: infinicable_image1_full.webp
+      thumb: infinicable_image1_thumb.webp
+    -
+      file: infinicable_image2_full.webp
+      thumb: infinicable_image2_thumb.webp
+    -
+      file: infinicable_image3_full.webp
+      thumb: infinicable_image3_thumb.webp
+    -
+      file: infinicable_image4_full.webp
+      thumb: infinicable_image4_thumb.webp
+  download:
+    -
+      file: infinicable-Windows.zip
+      platform: Windows
+      checksum: 639c8d1dbe3cfd35b1cd473a2cd8e0695413a211e6b98efffd04f0c55f29cc20
+-
+  project:
     name: 'Lost In Space'
     players: '1'
     controls:
