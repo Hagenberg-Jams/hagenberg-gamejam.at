@@ -34,6 +34,9 @@
       thumb: 2fail_image4_thumb.webp
   download:
     -
+      file: 'https://2fail.vercel.app/'
+      platform: Web
+    -
       file: 2fail-Web.zip
       platform: Web
       checksum: 89ec7207a0eaea0a05e8d265ce7aad6331b02b4866d9766e95579bd5527e2c35

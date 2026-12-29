@@ -259,10 +259,10 @@
     -
       file: fallinginlove_image4_full.webp
       thumb: fallinginlove_image4_thumb.webp
-  playonline:
+  download:
     -
-      url: 'http://playcanv.as/p/lgvUkAuU/'
-      platform: PlayCanvas
+      file: 'https://playcanv.as/p/lgvUkAuU/'
+      platform: Web
 -
   project:
     name: 'Flunkyball Simulator'
