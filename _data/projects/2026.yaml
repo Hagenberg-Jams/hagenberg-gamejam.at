@@ -917,7 +917,7 @@
       - E: Interact with objects
 
       Download the Windows build and launch the exe. Everything should work just fine I hope. Good luck. Tutorial included in the game, however good luck with the complexity.
-    description: 'You wake up in a very old and crappy space vessle. You try to navigate yourself through it. You try to do the best you can with what you have, reuse scrap, build connections, lose connections & more.'
+    description: 'You wake up in a very old and crappy space vessel. You try to navigate yourself through it. You try to do the best you can with what you have, reuse scrap, build connections, lose connections & more.'
   team:
     name: Macrohard
     members:
@@ -943,15 +943,15 @@
     -
       file: spacebyte-Linux.zip
       platform: Linux
-      checksum: 75a50eeefbeeb58aa2819af58614c2bab70ccf5d116a70906cc7dae909e0a265
+      checksum: fb765ab45591a3df0a5bfdc611d93865dda88765ad27c4fd04e78c9a5344ebef
     -
       file: spacebyte-macOS.zip
       platform: macOS
-      checksum: 660fba9bf88bd0f7e36c7af064759e1ce850d34abba94603aa1392eb97697a0b
+      checksum: 24cb3cc35f5449129dff375354b3b39f2e036740e167d5b251e49c258a38ea48
     -
       file: spacebyte-Windows.zip
       platform: Windows
-      checksum: 62f18ee41a5a0a093357e201acc55ce90f15fbd23a2c23a6289ee7d1f942d9ea
+      checksum: eded85863253208214361c4910ed0e73e021a2af38615d1227c06cbb331ffcad
 -
   project:
     name: 'Squid Pro Quo'
