@@ -312,6 +312,47 @@
       checksum: e192d1d9270a3c44272fb483a0c0b47acd865048c4b805a4f82a78a35e617c9d
 -
   project:
+    name: 'End of Signal - the final transmissions of ksuz'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      * Navigate and click with Mouse
+      * Space for Dialogue
+
+      ##
+    description: 'The Player must investigate a series of lost spacecrafts by steering a space-probe and deciphering signals'
+  team:
+    name: 'The scholars of ksuz (René)'
+    members:
+      - 'Anna Ludwig'
+      - 'Luka Mach'
+      - 'Leon Passecker'
+      - 'Lea Rubasch'
+  category: purists
+  winner: 'no'
+  headerimage: end-of-signal-the-final-transmissions-of-ksuz_header.webp
+  images:
+    -
+      file: end-of-signal-the-final-transmissions-of-ksuz_image1_full.webp
+      thumb: end-of-signal-the-final-transmissions-of-ksuz_image1_thumb.webp
+    -
+      file: end-of-signal-the-final-transmissions-of-ksuz_image2_full.webp
+      thumb: end-of-signal-the-final-transmissions-of-ksuz_image2_thumb.webp
+    -
+      file: end-of-signal-the-final-transmissions-of-ksuz_image3_full.webp
+      thumb: end-of-signal-the-final-transmissions-of-ksuz_image3_thumb.webp
+    -
+      file: end-of-signal-the-final-transmissions-of-ksuz_image4_full.webp
+      thumb: end-of-signal-the-final-transmissions-of-ksuz_image4_thumb.webp
+  download:
+    -
+      file: end-of-signal-the-final-transmissions-of-ksuz-Windows.zip
+      platform: Windows
+      checksum: f51d86c3b7eb6da2b231b2c4368303e01cdf8a85541ce3d5c90790aabd459724
+-
+  project:
     name: 'On My Radar'
     players: '1'
     controls:
