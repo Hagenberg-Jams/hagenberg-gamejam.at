@@ -848,6 +848,61 @@
       checksum: 9f315109364efd926fcb08244c885a0f8858366c17303ac060e6f181cc57a688
 -
   project:
+    name: 'The Enigma Signal'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      Game is made for PC, specifically windows PCs
+
+      - WASD - movement. Both in the cockpit and when piloting the mining drone
+      - Mouse - look around
+      - Left-click / E - interact
+      - Left-click - fire the mining laser to mine rocks
+      - X - skip all tutorials when you replay the game
+    description: |-
+      Long ago we received a mysterious signal from deep within the galaxy. The player is now aboard a spaceship, travelling from planet to planet, scanning it until they find the exact match.
+
+      This is a rogue-like survival & resource-management game, where the player must mine asteroids, keep up time-consuming machines and fend off monsters all in the quest to locate the origin of the Enigma Signal. This game has a full tutorial and a story ending. The game makes use of modules that the player can salvage from ancient shipwrecks and place in their own ship, as well as upgrades their equipment to fend off stronger areas. Had lots of fun with this game
+
+      Arrive at a planet, scan it, collect enough fuel to heat up the warp drive and go to the next planet
+  team:
+    name: MateussDev
+    members:
+      - 'Matvei Okhrimenko'
+  category: purists
+  winner: 'no'
+  headerimage: the-enigma-signal_header.webp
+  images:
+    -
+      file: the-enigma-signal_image1_full.webp
+      thumb: the-enigma-signal_image1_thumb.webp
+    -
+      file: the-enigma-signal_image2_full.webp
+      thumb: the-enigma-signal_image2_thumb.webp
+    -
+      file: the-enigma-signal_image3_full.webp
+      thumb: the-enigma-signal_image3_thumb.webp
+    -
+      file: the-enigma-signal_image4_full.webp
+      thumb: the-enigma-signal_image4_thumb.webp
+    -
+      file: the-enigma-signal_image5_full.webp
+      thumb: the-enigma-signal_image5_thumb.webp
+    -
+      file: the-enigma-signal_image6_full.webp
+      thumb: the-enigma-signal_image6_thumb.webp
+    -
+      file: the-enigma-signal_image7_full.webp
+      thumb: the-enigma-signal_image7_thumb.webp
+  download:
+    -
+      file: the-enigma-signal-Windows.zip
+      platform: Windows
+      checksum: 361c6c108cff4609e0e039154178e899ed004cdbf5c66aa2ccc20ea67d2313eb
+-
+  project:
     name: 'The Sandstorm'
     players: '2'
     controls:
