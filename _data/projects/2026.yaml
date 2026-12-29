@@ -552,9 +552,9 @@
       !DISCLAIMER! This game contains light swearing and a lot mold
     description: |-
       In a little house on the outskirts of town, there resides a peaceful, lovable mold which has taken residence all over the seemingly vacant building. 
-      Its peace is threatened when the local television crew seeks to expose the molds presence to the public! Should they convince the people, that the house is moldy, the community would tear it down and probably place a data-center or something in its stead.
+      Its peace is threatened when the local television crew seeks to expose the mold's presence to the public! Should they convince the people that the house is moldy, the community would tear it down and probably place a data-center or something in its stead.
 
-      The mold needs YOU to help interrupt the filmcrews broadcast in order to stop them from showing the public just how moldy the house really is and saving your little friend!
+      The mold needs YOU to help interrupt the film crew's broadcast in order to stop them from showing the public just how moldy the house really is and save your little friend!
   team:
     name: 'Sluttermäuse Inc.'
     members:
@@ -584,11 +584,11 @@
     -
       file: pilz-am-bau-Linux.zip
       platform: Linux
-      checksum: d93f05f3ffef6e00199831e6bb54442cc5f3d05e73dc38d09572e0b5a90e09a4
+      checksum: 1997fb0224b06daaebf0f6a5651f16f64929254bec1b88718aa4f15fdcbc918b
     -
       file: pilz-am-bau-Windows.zip
       platform: Windows
-      checksum: ac677985cb664d4f391da2f41335a2fff88e22989496d18269ed36f191d38675
+      checksum: fe2f6533c679cb5c6e6eb14aba4d00e45c89bdf10d8ddcd108d9166f14f471c6
 -
   project:
     name: 'Please Reconnect'
