@@ -1029,9 +1029,9 @@
     description: |-
       Long ago we received a mysterious signal from deep within the galaxy. The player is now aboard a spaceship, travelling from planet to planet, scanning it until they find the exact match.
 
-      This is a rogue-like survival & resource-management game, where the player must mine asteroids, keep up time-consuming machines and fend off monsters all in the quest to locate the origin of the Enigma Signal. This game has a full tutorial and a story ending. The game makes use of modules that the player can salvage from ancient shipwrecks and place in their own ship, as well as upgrades their equipment to fend off stronger areas. Had lots of fun with this game
+      This is a rogue-like survival & resource-management game, where the player must mine asteroids, keep up time-consuming machines and fend off monsters all in the quest to locate the origin of the Enigma Signal. This game has a full tutorial and a story ending. The game makes use of modules that the player can salvage from ancient shipwrecks and place in their own ship, as well as upgrades their equipment to fend off stronger areas. Had lots of fun with this game.
 
-      Arrive at a planet, scan it, collect enough fuel to heat up the warp drive and go to the next planet
+      Arrive at a planet, scan it, collect enough fuel to heat up the warp drive and go to the next planet.
   team:
     name: MateussDev
     members:
@@ -1065,7 +1065,7 @@
     -
       file: the-enigma-signal-Windows.zip
       platform: Windows
-      checksum: 361c6c108cff4609e0e039154178e899ed004cdbf5c66aa2ccc20ea67d2313eb
+      checksum: 887c0c2a67c9847ce8357cf58df97146d065e587a2fae4478b852b15ea5bbf6c
 -
   project:
     name: 'The Sandstorm'
