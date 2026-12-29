@@ -320,8 +320,6 @@
     controls_text: |-
       * Navigate and click with Mouse
       * Space for Dialogue
-
-      ##
     description: 'The Player must investigate a series of lost spacecrafts by steering a space-probe and deciphering signals'
   team:
     name: 'The scholars of ksuz (René)'
