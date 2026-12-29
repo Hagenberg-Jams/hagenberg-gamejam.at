@@ -50,6 +50,48 @@
       checksum: 16493067199657d87163d951e5c0bd00367c5ffa502894e42063d1619d73838a
 -
   project:
+    name: 'Diep Journey'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      - *Movement* = W/A/S/D
+      - *Interact/Open/Talk* = F 
+      - *Pick Dialogue Option* = Mouse + Leftclick
+
+      Be aware of your surroundings. Some suspicious or interesting places may be important for later. Remember to talk to people, as they can give valuable hints.
+    description: "Diep's journey is a small puzzle adventure with an interesting twist on the 'player + protagonist' dynamic. Meet some quirky characters and explore a colorful world with challenging puzzles. Will you help Diep to reach their home, or will you take a different path?"
+  team:
+    name: 'Creative Name Needed'
+    members:
+      - 'Niklas Mikeska'
+      - 'Andreas Schrattenecker'
+      - 'Aaron Bandion'
+      - 'Noah-Pascal Holst'
+  category: pragmatists
+  winner: 'no'
+  headerimage: diep-journey_header.webp
+  images:
+    -
+      file: diep-journey_image1_full.webp
+      thumb: diep-journey_image1_thumb.webp
+    -
+      file: diep-journey_image2_full.webp
+      thumb: diep-journey_image2_thumb.webp
+    -
+      file: diep-journey_image3_full.webp
+      thumb: diep-journey_image3_thumb.webp
+    -
+      file: diep-journey_image4_full.webp
+      thumb: diep-journey_image4_thumb.webp
+  download:
+    -
+      file: diep-journey-Windows.zip
+      platform: Windows
+      checksum: e192d1d9270a3c44272fb483a0c0b47acd865048c4b805a4f82a78a35e617c9d
+-
+  project:
     name: 'On My Radar'
     players: '1'
     controls:
