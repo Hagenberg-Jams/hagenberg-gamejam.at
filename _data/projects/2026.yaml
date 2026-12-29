@@ -50,6 +50,53 @@
       checksum: 16493067199657d87163d951e5c0bd00367c5ffa502894e42063d1619d73838a
 -
   project:
+    name: 'Cat Calling'
+    players: '1'
+    controls:
+      - mouse
+    controls_text: |-
+      Only mouse control
+
+      - Left click on yellow blinking lightswitch to start connection
+      - Right click on non-blinking to try connection
+      - Click top and bottom of Rolodex (left side of the screen) to flip through the profiles and positions
+
+      Very easy concept as you try to connect cat as a phone operator on a gigantic switchboard. From left to right you see letters, top to bottom numbers for your coordinates. 
+      Your rolodex has the responding cat to these coordinates. On the right of the screen a notebook can be found that gives you a list of unique and common attributes of the cat, the cat-caller is looking for.
+    description: |-
+      You are working as a phone operator and trying to connect other silly cat creatures with each other - Try to not lose or you will be reprehende
+      and have to clock out. Inspired by games like guess you receive a number of hints with which you have to connect the cat with each other on a grid.
+  team:
+    name: 'Exploding Gammaray Kittens'
+    members:
+      - 'Maximilian Kriegner'
+      - 'Lara Eck'
+      - 'Ahmet Akin'
+      - 'Helena Baranowska'
+      - 'Tobias Grantl'
+  category: purists
+  winner: 'no'
+  headerimage: cat-calling_header.webp
+  images:
+    -
+      file: cat-calling_image1_full.webp
+      thumb: cat-calling_image1_thumb.webp
+    -
+      file: cat-calling_image2_full.webp
+      thumb: cat-calling_image2_thumb.webp
+    -
+      file: cat-calling_image3_full.webp
+      thumb: cat-calling_image3_thumb.webp
+    -
+      file: cat-calling_image4_full.webp
+      thumb: cat-calling_image4_thumb.webp
+  download:
+    -
+      file: cat-calling-Windows.zip
+      platform: Windows
+      checksum: b2e4d6187c07e87709028925e75e14f851bbbd8eb0b7adee893cb6dd51f85d0e
+-
+  project:
     name: 'Dead Signal'
     players: '1'
     controls:
