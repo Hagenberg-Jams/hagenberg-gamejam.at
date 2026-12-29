@@ -332,8 +332,15 @@
       thumb: superelementalfighters_image4_thumb.webp
   download:
     -
-      file: superelementalfighters.zip
+      file: superelementalfightersWin.zip
       platform: Windows
+      checksum: 65462ec3c9fa37c1e4dc9bb7cff43a13c877b7560c734b9779242491540bf100
+      size: 47122263
+    -
+      file: superelementalfightersMac.zip
+      platform: macOS
+      checksum: 156c014b2c4704a714c52158a0519bdc698d05655e0bd6baddabd83d8a620a6c
+      size: 16726312
 -
   project:
     name: 'The Legend of Journey'
