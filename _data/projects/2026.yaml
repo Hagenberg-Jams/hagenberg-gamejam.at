@@ -494,7 +494,7 @@
       - mouse
     controls_text: |-
       Rhythm game controls: WASD
-      progress through dialog: SPACE/LMB
+      Progress through dialog: SPACE/LMB
     description: |-
       You, a snow bully driver in Greenland, spend your days trying to find rare metals for your exploitative company with a radar. Now they're doing layoffs, and you're stuck in your vehicle competing with a rival driver. Only one of you can keep the job – follow a week stuck alone together in a snowstorm.
 
@@ -528,11 +528,11 @@
     -
       file: on-my-radar-Linux.zip
       platform: Linux
-      checksum: 09a913a26e2ff7f471c55d2313d830c8f67befc41eeb6a586e53463fc756a814
+      checksum: 149aa8a97408682792f32d984c7272386d6c4752252bf87ca7d97c30250ca189
     -
       file: on-my-radar-Windows.zip
       platform: Windows
-      checksum: 8506a99810ede29c36729cbf7e4c7fd5ff6886caad0d649634d7dec705aa6e2b
+      checksum: a208b392dfe45c1415209a76112ca42ace272e08cfd71ea33c7dd8fa7fcc5481
 -
   project:
     name: 'Pilz am Bau'
