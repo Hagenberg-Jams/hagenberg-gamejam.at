@@ -395,6 +395,53 @@
       checksum: f98d7cb7bea7688be8a9b31fc42ab9ff93cb90ad7611cdc296d95d76b8cdc34a
 -
   project:
+    name: 'Lost Soul'
+    players: '1'
+    controls:
+      - keyboard
+      - gamepad
+    controls_text: |-
+      - WASD (Or controller) -> Walk
+      - Q or up key controller -> take control of body
+      - Space or bottom key controller -> interact (choose body or interact with soul)
+      - R -> Reset level
+
+      You want to aktivate your soul (flame) interacte with it with a body.
+      And try to get to the next points until you are free.
+    description: |-
+      You are a soul ready to be reborn, but you got lost on the way.
+      Deep in the darkness you find a body and can control it, but be careful, you can only control bodies near you.
+      With the help of the soulless bodys try to find a path / way to heaven or the you destined body
+
+      Everything is made by human hand.
+      No assets or AI used.
+  team:
+    name: Sleepy
+    members:
+      - 'Markus Timotheus Strasser'
+  category: purists
+  winner: 'no'
+  headerimage: lost-soul_header.webp
+  images:
+    -
+      file: lost-soul_image1_full.webp
+      thumb: lost-soul_image1_thumb.webp
+    -
+      file: lost-soul_image2_full.webp
+      thumb: lost-soul_image2_thumb.webp
+    -
+      file: lost-soul_image3_full.webp
+      thumb: lost-soul_image3_thumb.webp
+    -
+      file: lost-soul_image4_full.webp
+      thumb: lost-soul_image4_thumb.webp
+  download:
+    -
+      file: lost-soul-Windows.zip
+      platform: Windows
+      checksum: 5c31ca0339cc3ee4c2baf4febd470d29eca52112cbbd9e30fb14a2afe2f2ed62
+-
+  project:
     name: 'On My Radar'
     players: '1'
     controls:
