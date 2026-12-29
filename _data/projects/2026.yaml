@@ -64,8 +64,8 @@
       Very easy concept as you try to connect cat as a phone operator on a gigantic switchboard. From left to right you see letters, top to bottom numbers for your coordinates. 
       Your rolodex has the responding cat to these coordinates. On the right of the screen a notebook can be found that gives you a list of unique and common attributes of the cat, the cat-caller is looking for.
     description: |-
-      You are working as a phone operator and trying to connect other silly cat creatures with each other - Try to not lose or you will be reprehende
-      and have to clock out. Inspired by games like guess you receive a number of hints with which you have to connect the cat with each other on a grid.
+      You are working as a phone operator and trying to connect other silly cat creatures with each other - Try to not lose or you will be reprehended
+      and have to clock out. Inspired by games like guess you receive a number of hints with which you have to connect the cats with each other on a grid.
   team:
     name: 'Exploding Gammaray Kittens'
     members:
@@ -94,7 +94,7 @@
     -
       file: cat-calling-Windows.zip
       platform: Windows
-      checksum: b2e4d6187c07e87709028925e75e14f851bbbd8eb0b7adee893cb6dd51f85d0e
+      checksum: 00dbb17b302ddb37be0905f4728c971f80dc4811be1ff29477aeb713d84e43fa
 -
   project:
     name: 'Cubed in Space'
