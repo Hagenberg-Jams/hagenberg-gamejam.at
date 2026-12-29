@@ -97,6 +97,74 @@
       checksum: b2e4d6187c07e87709028925e75e14f851bbbd8eb0b7adee893cb6dd51f85d0e
 -
   project:
+    name: 'Cubed in Space'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      Connect a Rubiks Cube, the following cubes should work:
+
+      - GAN Gen2 protocol smart cubes:
+          - GAN Mini ui FreePlay
+          - GAN12 ui FreePlay
+          - GAN12 ui
+          - GAN356 i Carry S
+          - GAN356 i Carry
+          - GAN356 i 3
+          - Monster Go 3Ai
+      - MoYu AI 2023 (this cube uses GAN Gen2 protocol)
+      - GAN Gen3 protocol smart cubes:
+          - GAN356 i Carry 2 <- USING THIS ONE FOR THE JAM
+      - GAN Gen4 protocol smart cubes:
+          - GAN12 ui Maglev
+          - GAN14 ui FreePlay
+
+      OR use keyboard controls
+
+      - U - rotate top layer
+      - L - rotate blue layer
+      - R - rotate green layer
+      - F - rotate orange layer
+      - B - rotate red layer
+      - D - rotate yellow layer
+      - ESC - pause menu
+
+      Open the EXE and activate the cube, it should connect automatically, else restart a few times until it works.
+
+      Rotate the layers around to position the boosters in the way you want to go, then navigate from one signal tower to the next.
+
+      Dialogs can either be navigated via mouse, space (space + ESC for quick skip), or any rotation of the cube.
+    description: 'Navigate your Rubiks Ship around space to find out why the Planet exploded!'
+  team:
+    name: 'Nocturnal Ducks'
+    members:
+      - 'Elias Wolschlager'
+      - 'Nori Greinecker'
+      - 'Anja Greinecker'
+  category: purists
+  winner: 'no'
+  headerimage: cubed-in-space_header.webp
+  images:
+    -
+      file: cubed-in-space_image1_full.webp
+      thumb: cubed-in-space_image1_thumb.webp
+    -
+      file: cubed-in-space_image2_full.webp
+      thumb: cubed-in-space_image2_thumb.webp
+    -
+      file: cubed-in-space_image3_full.webp
+      thumb: cubed-in-space_image3_thumb.webp
+    -
+      file: cubed-in-space_image4_full.webp
+      thumb: cubed-in-space_image4_thumb.webp
+  download:
+    -
+      file: cubed-in-space-Windows.zip
+      platform: Windows
+      checksum: d069e9996760d0527b5fef313ecae0dde552da0f479c0cb1522e28309764bf89
+-
+  project:
     name: 'Dead Air Checkout: Nite Mart'
     players: '1'
     controls:
