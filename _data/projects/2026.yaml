@@ -61,8 +61,8 @@
       - Right click on non-blinking to try connection
       - Click top and bottom of Rolodex (left side of the screen) to flip through the profiles and positions
 
-      Very easy concept as you try to connect cat as a phone operator on a gigantic switchboard. From left to right you see letters, top to bottom numbers for your coordinates. 
-      Your rolodex has the responding cat to these coordinates. On the right of the screen a notebook can be found that gives you a list of unique and common attributes of the cat, the cat-caller is looking for.
+      Very easy concept as you try to connect cats as a phone operator on a gigantic switchboard. From left to right you see letters, top to bottom numbers for your coordinates. 
+      Your rolodex has the responding cat to these coordinates. On the right of the screen a notebook can be found that gives you a list of unique and common attributes of the cat the cat-caller is looking for.
     description: |-
       You are working as a phone operator and trying to connect other silly cat creatures with each other - Try to not lose or you will be reprehended
       and have to clock out. Inspired by games like guess you receive a number of hints with which you have to connect the cats with each other on a grid.
@@ -94,7 +94,7 @@
     -
       file: cat-calling-Windows.zip
       platform: Windows
-      checksum: 00dbb17b302ddb37be0905f4728c971f80dc4811be1ff29477aeb713d84e43fa
+      checksum: 587952d7905a5614b07249cc5a223478978bc402e6c6ffa149c50f2367d0eabd
 -
   project:
     name: 'Cubed in Space'
