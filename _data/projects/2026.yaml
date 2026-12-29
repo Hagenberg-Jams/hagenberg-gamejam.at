@@ -278,7 +278,7 @@
     controls_text: |-
       - *Movement* = W/A/S/D
       - *Interact/Open/Talk* = F 
-      - *Pick Dialogue Option* = Mouse + Leftclick
+      - *Pick Dialogue Option* = Mouse + Left click
 
       Be aware of your surroundings. Some suspicious or interesting places may be important for later. Remember to talk to people, as they can give valuable hints.
     description: "Diep's journey is a small puzzle adventure with an interesting twist on the 'player + protagonist' dynamic. Meet some quirky characters and explore a colorful world with challenging puzzles. Will you help Diep to reach their home, or will you take a different path?"
@@ -309,7 +309,7 @@
     -
       file: diep-journey-Windows.zip
       platform: Windows
-      checksum: e192d1d9270a3c44272fb483a0c0b47acd865048c4b805a4f82a78a35e617c9d
+      checksum: 304865f35c6781b89a3ea9ebd1223f41b8273083889e949924d8b8a951505571
 -
   project:
     name: 'End of Signal - the final transmissions of ksuz'
