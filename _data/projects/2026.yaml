@@ -50,6 +50,59 @@
       checksum: 16493067199657d87163d951e5c0bd00367c5ffa502894e42063d1619d73838a
 -
   project:
+    name: 'Dead Signal'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      -	WASD: walk
+      -	Mouse: Look around
+      -	Spacebar: Jump
+      -	E: Interact
+      -	Right Mouse Button: Use binoculars
+      	- Scroll wheel: zoom in and out
+      -	P: Back to main menu
+
+      1. Find a ship’s call sign
+      2. Tap it in morse to connect
+      3. Send a command:
+      	- L [.-..] turn left
+      	- R [.-.] turn right
+      	- S […] wait for 15 seconds
+      	- G [--.] go to the harbor
+      A short press is a dot, a long press is a dash.
+    description: |-
+      The power is out. The ships are still coming.
+      You’re a lighthouse keeper on a foggy night. Then the lightning strikes, the light die and all you have left to guide the ships home is morse code.
+      Spot the ships through your binoculars, send their call sign and steer them past the rocks before it’s too late.
+  team:
+    name: Eenmanszaak
+    members:
+      - 'Gijs Elderman'
+  category: purists
+  winner: 'no'
+  headerimage: dead-signal_header.webp
+  images:
+    -
+      file: dead-signal_image1_full.webp
+      thumb: dead-signal_image1_thumb.webp
+    -
+      file: dead-signal_image2_full.webp
+      thumb: dead-signal_image2_thumb.webp
+    -
+      file: dead-signal_image3_full.webp
+      thumb: dead-signal_image3_thumb.webp
+    -
+      file: dead-signal_image4_full.webp
+      thumb: dead-signal_image4_thumb.webp
+  download:
+    -
+      file: dead-signal-Windows.zip
+      platform: Windows
+      checksum: d3ae507a1fa98a234b3f1de02ec0c1611b8a837f56de705d21d72f2494405956
+-
+  project:
     name: 'Diep Journey'
     players: '1'
     controls:
