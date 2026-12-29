@@ -241,7 +241,7 @@
       A short press is a dot, a long press is a dash.
     description: |-
       The power is out. The ships are still coming.
-      You’re a lighthouse keeper on a foggy night. Then the lightning strikes, the light die and all you have left to guide the ships home is morse code.
+      You’re a lighthouse keeper on a foggy night. Then the lightning strikes, the light dies and all you have left to guide the ships home is morse code.
       Spot the ships through your binoculars, send their call sign and steer them past the rocks before it’s too late.
   team:
     name: Eenmanszaak
@@ -267,7 +267,7 @@
     -
       file: dead-signal-Windows.zip
       platform: Windows
-      checksum: d3ae507a1fa98a234b3f1de02ec0c1611b8a837f56de705d21d72f2494405956
+      checksum: b8807f4c47307cd39a89d3ae6d46833325cc1181ff1e74974df3ec5e0f267452
 -
   project:
     name: 'Diep Journey'
