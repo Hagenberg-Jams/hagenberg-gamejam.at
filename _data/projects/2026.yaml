@@ -320,7 +320,7 @@
     controls_text: |-
       * Navigate and click with Mouse
       * Space for Dialogue
-    description: 'The Player must investigate a series of lost spacecrafts by steering a space-probe and deciphering signals'
+    description: 'The player must investigate a series of lost spacecraft by steering a space probe and deciphering signals.'
   team:
     name: 'The scholars of ksuz (René)'
     members:
@@ -348,7 +348,7 @@
     -
       file: end-of-signal-the-final-transmissions-of-ksuz-Windows.zip
       platform: Windows
-      checksum: f51d86c3b7eb6da2b231b2c4368303e01cdf8a85541ce3d5c90790aabd459724
+      checksum: f9dd18279054111e35573d80117e495daa24941828e02b13d813d33787e3641c
 -
   project:
     name: InfiniCable
