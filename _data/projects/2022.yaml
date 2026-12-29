@@ -35,6 +35,7 @@
       file: angelonprohibition.zip
       platform: Windows
       checksum: 82f25a6356f634b8057b3808274220862bb4d90ad59dc2f010fdfda83a557d02
+      size: 45035347
 -
   project:
     name: 'Car Jack'
@@ -71,6 +72,7 @@
       file: carjack.zip
       platform: Windows
       checksum: 67e2661c775aac0b36e36a3e9bfb1febb1698e843e3c5a96b3ad519122f47ba4
+      size: 132427186
 -
   project:
     name: 'Der Rattenfänger von Götschka'
@@ -107,6 +109,7 @@
       file: derrattenfaengervongoetschka.zip
       platform: Windows
       checksum: 97b6466b98907fa2492c4de4e86e58fc44d9143c0b6e658d5cd8197c4b2f02c3
+      size: 67985864
 -
   project:
     name: Ekia
@@ -146,6 +149,7 @@
       file: ekia.zip
       platform: Windows
       checksum: d8f373ba7b436796974252b506f8a5cd713533aaff5267f0f4d051305361210e
+      size: 57918227
 -
   project:
     name: 'Fund Raider'
@@ -183,6 +187,7 @@
       file: fundraider.zip
       platform: Windows
       checksum: da971c976144e7407d462909089eef23f432f5d2b7aa5269b5287cab459932d9
+      size: 103092353
 -
   project:
     name: '"Good" Boy'
@@ -217,6 +222,7 @@
       file: goodboy.zip
       platform: Windows
       checksum: 48016a85ffea726ebe8a5568d4e3c95b1506f2806fbfc4343fa01430588cfdfa
+      size: 42714315
 -
   project:
     name: Hack-IT
@@ -228,14 +234,17 @@
       You are an expert hacker who a mysterious stranger contacts for contract work. You are asked to infiltrate an enemy system without asking any questions. However, it soon becomes clear that the stranger is willing to go to extreme lengths to achieve his goals.
 
       As you finish contracts, you earn money to upgrade your systems. Play multiple times to solve even the most challenging objectives.
-    controls_text: "Move - WASD\nShoot - Left Click / Space\nPause - ESC"
+    controls_text: |-
+      Move - WASD
+      Shoot - Left Click / Space
+      Pause - ESC
   team:
     name: Sboonorp
     members:
       - 'Stijn Driessens'
-      - 'CyberFreak44'
-      - 'Danielk0703'
-      - 'TheGamblingMan'
+      - CyberFreak44
+      - Danielk0703
+      - TheGamblingMan
       - 'Tim Willaert'
   winner: jury
   headerimage: hackit_header.webp
@@ -257,6 +266,7 @@
       file: hackit.zip
       platform: Windows
       checksum: 79fbf7d6dffdafa77eb367b9359e2f6a16eb74cf4f8a1a6673c87a8b371b1821
+      size: 32370922
 -
   project:
     name: Rotzbuab
@@ -295,6 +305,7 @@
       file: rotzbuab.zip
       platform: Windows
       checksum: dd1460ca5e9ce05fc4bcdda01050bf72e38bcb0a121e14aef2a91c19db3cbd63
+      size: 43617694
 -
   project:
     name: "Santa's Crystal Mess"
@@ -334,6 +345,7 @@
       file: santascrystalmess.zip
       platform: Windows
       checksum: 883e7e9bc872ce455cf54402ff8754e2fb18501bea441ecd2ad83cde8c4d099c
+      size: 237813994
 -
   project:
     name: 'Snails with Feet'
@@ -369,6 +381,7 @@
       file: snailswithfeet.zip
       platform: Windows
       checksum: 703e75e06052aec60392f5cbb60b96a69449e0c8be298eeef4f97ebe5d953635
+      size: 70821462
 -
   project:
     name: 'The Rise and Fall of Bernd'
@@ -403,3 +416,4 @@
       file: theriseandfallofbernd.zip
       platform: Windows
       checksum: e2695546be2847ec4a988fd6b223327a926d43673aab22b09d6a2455cb8ff340
+      size: 378271588

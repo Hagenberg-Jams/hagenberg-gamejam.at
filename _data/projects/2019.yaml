@@ -38,6 +38,7 @@
       file: abedtimestory.zip
       platform: Windows
       checksum: d36d51edba383f397353beba17e15a4d91e390b242c8c6f739318b53ab500b08
+      size: 904504050
 -
   project:
     name: 'Block Western'
@@ -75,6 +76,7 @@
       file: blockwestern.zip
       platform: Windows
       checksum: d743efca7723fff3227587b6e76c8ee83200c0d558bb4e96df0aba199be21ed0
+      size: 21944297
 -
   project:
     name: 'BLUT BLUT BLUT'
@@ -116,6 +118,7 @@
       file: blutblutblut.zip
       platform: Windows
       checksum: 17fa17156b6b697d3dc6fe41f8bc00fdb82acc5408867da94cf84af590e4fdb6
+      size: 19608194
 -
   project:
     name: Erfrechung
@@ -156,6 +159,7 @@
       file: erfrechung.zip
       platform: Windows
       checksum: c864ec330a8975ff2a8822a9b11dd68f36c6e3b1ccbb0be2395a1fee186401b8
+      size: 447727538
 -
   project:
     name: 'Eternal Duty'
@@ -190,14 +194,17 @@
       file: eternaldutyWin.zip
       platform: Windows
       checksum: 7050fe35fd4443cca93bfc756d0412df24f093a50c76eccf0bb99395f42aec39
+      size: 25627209
     -
       file: eternaldutyMac.zip
       platform: macOS
       checksum: e17159d88c2d56889e5e59b94df5250429d778b426c50307ff7e43e2093c72f1
+      size: 28441065
     -
       file: eternaldutyLinux.zip
       platform: Linux
       checksum: fa0a083a31eba5d451c5c6cb7285639736964d440f69d4d634f2c9dfc012250a
+      size: 28728841
 -
   project:
     name: 'Santa, Baby!'
@@ -236,6 +243,7 @@
       file: santababy.zip
       platform: Windows
       checksum: f318e2becd7bdb250f1ba5e2f6cae3c315d90d64d3d65f683c959d740b89fa87
+      size: 176590081
 -
   project:
     name: 'Space Politics'
@@ -277,6 +285,7 @@
       file: spacepolitics.zip
       platform: Windows
       checksum: 7e39efc956e85b5c74dfb86ca0a9e4451ff077650932a45f43e7628a2171613d
+      size: 80551518
 -
   project:
     name: 'Summoning Pet Demons'
@@ -316,14 +325,17 @@
       file: summoningpetdemonsWin.zip
       platform: Windows
       checksum: 22f93f693d08fe1838ff35fe4b0a0c0da9a973d87f5e3bd0276a032b45ef6c85
+      size: 35281314
     -
       file: summoningpetdemonsMac.zip
       platform: macOS
       checksum: ef6caac90f6df31f0df761d0821afd413bc4cc4b82508f3aa7de3dd2bb4258cb
+      size: 35187523
     -
       file: summoningpetdemonsLinux.zip
       platform: Linux
       checksum: 484e54114545ccde7bfa51c55545a13c6b89f18298bfa3525ba67f1794dc758d
+      size: 37928106
 -
   project:
     name: 'The Blame Game'
@@ -364,14 +376,17 @@
       file: theblamegameWin.zip
       platform: Windows
       checksum: 080227897ede1c50a0c7a6be5291560dfe8288fdef5bde4fd3b63bc9abcaf7cd
+      size: 88289087
     -
       file: theblamegameMac.zip
       platform: macOS
       checksum: a5764e8ad09f2a2d5e75b58d3864a5132c4990330e5b89770c7e3b55ea3c2171
+      size: 90572323
     -
       file: theblamegameLinux.zip
       platform: Linux
       checksum: 1679d956631756569fa43a2f3733458fec85b89999a927d59f9ae5f0e7c8a772
+      size: 92466529
 -
   project:
     name: 'Time - emiT'
@@ -417,6 +432,7 @@
       file: timeemit.zip
       platform: Windows
       checksum: c148531dbb11d861afa081c9e329a9b2e54d5fc850326d50a4a21f74a85eb6a5
+      size: 33814220
 -
   project:
     name: Valhella
@@ -459,3 +475,4 @@
       file: valhella.zip
       platform: Windows
       checksum: 0764fa9c11e39de21ced7a7f2eaaefa97321fcca16c0c99e031419fc5507be94
+      size: 32899727

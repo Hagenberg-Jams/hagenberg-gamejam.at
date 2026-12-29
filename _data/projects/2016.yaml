@@ -34,6 +34,7 @@
       file: callyourmom.zip
       platform: Windows
       checksum: 33ba401a3069a9cbcfe0fc8e8f1ab8dc44c89545dafb3dfb61de07e3b1697fbd
+      size: 25931847
 -
   project:
     name: 'Dark Booty'
@@ -70,6 +71,7 @@
       file: darkbooty.zip
       platform: Windows
       checksum: 04e3458da1e7989d0ca61fe2a284ff39b3ab487498aed7ed281beaf1b5923c6a
+      size: 52515462
 -
   project:
     name: 'Divided We Stand'
@@ -106,6 +108,7 @@
       file: dividedwestand.zip
       platform: Windows
       checksum: 3fb1808376ef36555b6cefbdf21d197dc597a523a1f53c7d288a144cfe37702f
+      size: 26987621
 -
   project:
     name: 'Drop Down For What'
@@ -143,10 +146,12 @@
       file: dropdownforwhatWin.zip
       platform: Windows
       checksum: bb94004e5948fdb2fca405f2e1f5bd76c5d7a929bbf5c98a1ef3a235e1292681
+      size: 17498719
     -
       file: dropdownforwhatMac.zip
       platform: macOS
       checksum: 973b54dcaa6a639e154fb656335902b3a9f95a252d6450ee1dc88f373203af1f
+      size: 19104723
 -
   project:
     name: 'Elevator Pitch'
@@ -183,6 +188,7 @@
       file: elevatorpitch.zip
       platform: Windows
       checksum: 8bea1b57e93cbdb24b5cd675fe662d0f23a5593e21906f3aa771dc0f57f76adf
+      size: 13689707
 -
   project:
     name: 'Elevator Rush'
@@ -221,6 +227,7 @@
       file: elevatorrush.zip
       platform: Windows
       checksum: b615140b7ec5f7be6238198c932d1ce887285d8de4d55a2d04a5b695c20a1017
+      size: 39607163
 -
   project:
     name: 'Falling in Love'
@@ -294,6 +301,7 @@
       file: flunkyballsimulator.zip
       platform: Windows
       checksum: be2711552392b1de3cf51b7cec966422568fbebb7d0ef7ab15afe2da31f08c23
+      size: 17297229
 -
   project:
     name: 'Panda Punch'
@@ -330,6 +338,7 @@
       file: pandapunch.zip
       platform: Windows
       checksum: 6a76f82c521044f7a5c1e33036fc31146ab2e2a3f1ef4d4f331720b7b784eb59
+      size: 39891609
 -
   project:
     name: Ram-Hog-Boom
@@ -369,6 +378,7 @@
       file: ram-hog-boom.zip
       platform: Windows
       checksum: c299a96ed2520d4601339328f0cf89e5abf5f113959a11285d2b19e40a5f0711
+      size: 58879336
 -
   project:
     name: Shields
@@ -403,6 +413,7 @@
       file: shields.zip
       platform: Windows
       checksum: c75f9b23282f46999534cfad899683bf5c1278e1cc0fd55dfd5baa3b0990fa07
+      size: 21930810
 -
   project:
     name: 'Stoned 2 Death'
@@ -440,6 +451,7 @@
       file: stoned2death.zip
       platform: Windows
       checksum: fe8682da98ca4e3dd5fbcd650395a435a8d39f6430e7912f79622922452726ab
+      size: 25023570
 -
   project:
     name: 'Urtica Marina'
@@ -477,3 +489,4 @@
       file: urticamarina.zip
       platform: Windows
       checksum: 6733fbdf3ba5842e1a81a66c09e3fe64a06a2016fa613dec9a458c03eb37f502
+      size: 45772335

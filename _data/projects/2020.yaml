@@ -34,6 +34,7 @@
       file: area2020.zip
       platform: Windows
       checksum: 3359ee206f139b2525183878c1edb71cb13d84fe79b58589b5da6b1e45bfdce9
+      size: 60251416
 -
   project:
     name: 'Back in Time'
@@ -74,6 +75,7 @@
       file: backintime.zip
       platform: Windows
       checksum: 462c2fe7c939ae962b66230d738787a05b8c1604faa4bd684b8fb89f8121ba9c
+      size: 33301756
 -
   project:
     name: 'Bodybuilder Blackout'
@@ -114,6 +116,7 @@
       file: bodybuilderblackout.zip
       platform: Windows
       checksum: 26a7b308a9feceb243c4846cbfcdbb9842398427516cce8ce05cbc6dbbb42a0c
+      size: 35068694
 -
   project:
     name: 'Cyberspace 2020'
@@ -149,6 +152,7 @@
       file: cyberspace2020.zip
       platform: Windows
       checksum: f74868ebb3af6dd685f6d53434d8a0b410912e15bdb5ef0fe6e04c9a980309c7
+      size: 46784836
 -
   project:
     name: 'Hätte Hätte Fahrradkette'
@@ -189,6 +193,7 @@
       file: haettehaettefahrradkette.zip
       platform: Windows
       checksum: a9037baf3c2f9dc7b708f465eee2ab8580c6ba95c42665e92d26d65fa3bd9317
+      size: 206135249
 -
   project:
     name: 'Roberto Karotto'
@@ -227,6 +232,7 @@
       file: robertokarotto.zip
       platform: Windows
       checksum: 665ff12f5e59a9f33696a26ea53d76ca912cd7967466f2030d8d92605d686476
+      size: 24912282
 -
   project:
     name: Unplanet
@@ -264,10 +270,12 @@
       file: unplanetWin.zip
       platform: Windows
       checksum: fdf39c156a0ff34acab61a0be7a025d513d7348318b8bf968bcf90bae8686ebb
+      size: 61490583
     -
       file: unplanetLinux.zip
       platform: Linux
       checksum: d0039aa14d47e9bd9d62b61fe84f7f454e5e632bf89c83f322b33339dbca4ec3
+      size: 96524193
 -
   project:
     name: WIZZ
@@ -302,3 +310,4 @@
       file: wizz.zip
       platform: Windows
       checksum: 5d7337177df3d8aee296a6722ac34f80c3d0054995ce88c45662ca10da18329c
+      size: 433617375

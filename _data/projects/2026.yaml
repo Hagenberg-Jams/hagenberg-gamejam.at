@@ -48,6 +48,7 @@
       file: cast-away-Windows.zip
       platform: Windows
       checksum: 16493067199657d87163d951e5c0bd00367c5ffa502894e42063d1619d73838a
+      size: 120555777
 -
   project:
     name: 'Cat Calling'
@@ -95,6 +96,7 @@
       file: cat-calling-Windows.zip
       platform: Windows
       checksum: 587952d7905a5614b07249cc5a223478978bc402e6c6ffa149c50f2367d0eabd
+      size: 44254810
 -
   project:
     name: 'Cubed in Space'
@@ -164,6 +166,7 @@
       file: cubed-in-space-Windows.zip
       platform: Windows
       checksum: c0324cf1b916aef4f9d7c99c8c21bf74e22a7f7562dbf31c4e0a5407e5ff39dd
+      size: 37320020
 -
   project:
     name: 'Dead Air Checkout: Nite Mart'
@@ -216,6 +219,7 @@
       file: dead-air-checkout-nite-mart-Windows.zip
       platform: Windows
       checksum: d01df54dae365ed253f215c92f22870e18d9a3ce31253f7bc2ad9f8d185a639c
+      size: 102794174
 -
   project:
     name: 'Dead Signal'
@@ -269,6 +273,7 @@
       file: dead-signal-Windows.zip
       platform: Windows
       checksum: b8807f4c47307cd39a89d3ae6d46833325cc1181ff1e74974df3ec5e0f267452
+      size: 41932652
 -
   project:
     name: 'Diep Journey'
@@ -311,6 +316,7 @@
       file: diep-journey-Windows.zip
       platform: Windows
       checksum: 304865f35c6781b89a3ea9ebd1223f41b8273083889e949924d8b8a951505571
+      size: 47725324
 -
   project:
     name: 'End of Signal – The Final Transmissions of Ksuz'
@@ -350,6 +356,7 @@
       file: end-of-signal-the-final-transmissions-of-ksuz-Windows.zip
       platform: Windows
       checksum: a1e623a2a9d2d4912a2d7099764e9cd29f3444c4405778246852f0f0dcc67dd8
+      size: 58315037
 -
   project:
     name: InfiniCable
@@ -397,6 +404,7 @@
       file: infinicable-Windows.zip
       platform: Windows
       checksum: 9ccca2fdb6380db19e364c31ad43353b273dce8f178723befac51e61cd2fe006
+      size: 63559969
 -
   project:
     name: 'Lost In Space'
@@ -439,6 +447,7 @@
       file: lost-in-space-Web.zip
       platform: Web
       checksum: f98d7cb7bea7688be8a9b31fc42ab9ff93cb90ad7611cdc296d95d76b8cdc34a
+      size: 640885
 -
   project:
     name: 'Lost Soul'
@@ -486,6 +495,7 @@
       file: lost-soul-Windows.zip
       platform: Windows
       checksum: cbc0b625f6afa010bab708e672360bbe1ef365056535e92b17bad87969d4e077
+      size: 39837095
 -
   project:
     name: 'On My Radar'
@@ -530,10 +540,12 @@
       file: on-my-radar-Linux.zip
       platform: Linux
       checksum: 149aa8a97408682792f32d984c7272386d6c4752252bf87ca7d97c30250ca189
+      size: 124637591
     -
       file: on-my-radar-Windows.zip
       platform: Windows
       checksum: a208b392dfe45c1415209a76112ca42ace272e08cfd71ea33c7dd8fa7fcc5481
+      size: 124244274
 -
   project:
     name: 'Pilz am Bau'
@@ -586,10 +598,12 @@
       file: pilz-am-bau-Linux.zip
       platform: Linux
       checksum: 60795ecb13e83e41d7dfcbdbcc3d0d42d2ca5216214bf0348e5c91c3be1cfac0
+      size: 216775753
     -
       file: pilz-am-bau-Windows.zip
       platform: Windows
       checksum: 90e6ea3f281b2f00e839800c68b561af87c4d77ba3678ed8f0a2308c039546ae
+      size: 220152149
 -
   project:
     name: 'Please Reconnect'
@@ -655,14 +669,17 @@
       file: please-reconnect-Linux.zip
       platform: Linux
       checksum: 5987d6c006547865ba4815c3617c13e2c76f9a868c649ff8206954259a220000
+      size: 51786921
     -
       file: please-reconnect-macOS.zip
       platform: macOS
       checksum: a8944d8fa9be535318ceb9427e3a2e1ad72ff77226c8936882051f652a8cb4e3
+      size: 80030070
     -
       file: please-reconnect-Windows.zip
       platform: Windows
       checksum: 2873b456ff81d399795981d6cd13087417a66ec964f81d4219f2bbe902527aa3
+      size: 58935045
 -
   project:
     name: 'Radio Silence'
@@ -710,6 +727,7 @@
       file: radio-silence-Windows.zip
       platform: Windows
       checksum: 39734976d578f54f75553513dee68f10f91cc8da8c53618933239bae5ff83475
+      size: 88958127
 -
   project:
     name: Rudyation
@@ -754,10 +772,12 @@
       file: rudyation-Linux.zip
       platform: Linux
       checksum: e84565f137c2727ef6d958ee825692c647b61238190b5541e21b2893f9901f1c
+      size: 51841681
     -
       file: rudyation-Windows.zip
       platform: Windows
       checksum: ef36d86f650dc019703866744e77c2f2bac45fbc6d904d476e711e40f5aa1552
+      size: 56071980
 -
   project:
     name: SackDÖÖMer
@@ -845,14 +865,17 @@
       file: sackdoomer-macOS.zip
       platform: macOS
       checksum: 1f1aeb519503229ae1ad86c8ac6e012977ad6dec8b23a3a48f09d54563f4c0cd
+      size: 81888261
     -
       file: sackdoomer-Web.zip
       platform: Web
       checksum: ade56b08da3b5bc7f8260df2ab2869a3d2a34bfaa4c4d33d9de5f28826f62a50
+      size: 32572285
     -
       file: sackdoomer-Windows.zip
       platform: Windows
       checksum: 0e74fd4ca6a66a9daf15caa118bf641653d068d66fddb056a961d245c0620f20
+      size: 60014267
 -
   project:
     name: 'South Hagenberg: The Premature Disconnection'
@@ -905,6 +928,7 @@
       file: south-hagenberg-the-premature-disconnection-Windows.zip
       platform: Windows
       checksum: ab1f4b819043900e404f5c494580461a2c9b52d9d0afe9f825a86272f5b01880
+      size: 150277394
 -
   project:
     name: Spacebyte
@@ -945,14 +969,17 @@
       file: spacebyte-Linux.zip
       platform: Linux
       checksum: fb765ab45591a3df0a5bfdc611d93865dda88765ad27c4fd04e78c9a5344ebef
+      size: 48699278
     -
       file: spacebyte-macOS.zip
       platform: macOS
       checksum: 24cb3cc35f5449129dff375354b3b39f2e036740e167d5b251e49c258a38ea48
+      size: 77278596
     -
       file: spacebyte-Windows.zip
       platform: Windows
       checksum: eded85863253208214361c4910ed0e73e021a2af38615d1227c06cbb331ffcad
+      size: 54656132
 -
   project:
     name: 'Squid Pro Quo'
@@ -1012,6 +1039,7 @@
       file: squid-pro-quo-Windows.zip
       platform: Windows
       checksum: 9f315109364efd926fcb08244c885a0f8858366c17303ac060e6f181cc57a688
+      size: 342833398
 -
   project:
     name: 'The Enigma Signal'
@@ -1067,6 +1095,7 @@
       file: the-enigma-signal-Windows.zip
       platform: Windows
       checksum: 452af3ca64df0c10f35efd3aa70d1695ebb177fd4942e5c041f8773195fb5ba6
+      size: 428193929
 -
   project:
     name: 'The Sandstorm'
@@ -1112,6 +1141,7 @@
       file: the-sandstorm-Windows.zip
       platform: Windows
       checksum: 89dc5e6295ba02d0c36a3b1a7054f12ef85165ccb4471049bd5e03f026ae9d7b
+      size: 186817677
 -
   project:
     name: 'Uranium Diver'
@@ -1168,7 +1198,9 @@
       file: uranium-diver-Linux.zip
       platform: Linux
       checksum: cd577be7733fa1061414d54bc7bfe8e033c13ce5cc6ee139fb6b36aefc32cf1a
+      size: 65038419
     -
       file: uranium-diver-Windows.zip
       platform: Windows
       checksum: fe0692cc8daf7d0390078e9235742bfd201ee1f347698f2979a8be0c8cc6489b
+      size: 78785313
