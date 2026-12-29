@@ -103,7 +103,7 @@
       - keyboard
       - mouse
     controls_text: |-
-      Connect a Rubiks Cube, the following cubes should work:
+      Connect a Rubik's Cube, the following cubes should work:
 
       - GAN Gen2 protocol smart cubes:
           - GAN Mini ui FreePlay
@@ -162,7 +162,7 @@
     -
       file: cubed-in-space-Windows.zip
       platform: Windows
-      checksum: a632896b1a6a24556009e1b09dad2d8b1be004c2c3d3b58cefbe9d0a52f3abdc
+      checksum: c0324cf1b916aef4f9d7c99c8c21bf74e22a7f7562dbf31c4e0a5407e5ff39dd
 -
   project:
     name: 'Dead Air Checkout: Nite Mart'
