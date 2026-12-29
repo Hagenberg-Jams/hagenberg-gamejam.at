@@ -97,6 +97,58 @@
       checksum: b2e4d6187c07e87709028925e75e14f851bbbd8eb0b7adee893cb6dd51f85d0e
 -
   project:
+    name: 'Dead Air Checkout: Nite Mart'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      - **Mouse** — Look around from behind the counter.
+      - **Left click** — Interact with an object or pick up a note. Click again to unfold it.
+      - **Click and drag** — Turn a note over to read the back.
+      - **Mouse wheel** — Aim at the left radio knob to adjust the volume or the right knob to change stations.
+      - **Space** — Speak when a reply is available. Hold during the credits to skip them.
+      - **Tab** — Open or close your collected notes.
+      - **Esc** — Pause or resume.
+      - **R** — Restart the shift.
+
+      Just start the game!
+    description: |-
+      Ever wanted to try out an ordinary cashier job? Here is your excellent opportunity to do overtime
+      because the manager delegated his job to you AGAIN. 
+      It's quite simple to finish the shift, just follow the rules. Simple as that.
+      Disclaimer: In case of heart attack, no liability is taken neither by store owners, nor by developers.
+  team:
+    name: 'Late to the Party'
+    members:
+      - 'Elizaveta Voropaeva'
+      - 'Sandro Tadic'
+  category: pilots
+  winner: 'no'
+  headerimage: dead-air-checkout-nite-mart_header.webp
+  images:
+    -
+      file: dead-air-checkout-nite-mart_image1_full.webp
+      thumb: dead-air-checkout-nite-mart_image1_thumb.webp
+    -
+      file: dead-air-checkout-nite-mart_image2_full.webp
+      thumb: dead-air-checkout-nite-mart_image2_thumb.webp
+    -
+      file: dead-air-checkout-nite-mart_image3_full.webp
+      thumb: dead-air-checkout-nite-mart_image3_thumb.webp
+    -
+      file: dead-air-checkout-nite-mart_image4_full.webp
+      thumb: dead-air-checkout-nite-mart_image4_thumb.webp
+    -
+      file: dead-air-checkout-nite-mart_image5_full.webp
+      thumb: dead-air-checkout-nite-mart_image5_thumb.webp
+  download:
+    -
+      file: dead-air-checkout-nite-mart-Windows.zip
+      platform: Windows
+      checksum: f929ed47a566188262c76b6cbd69bd3b9691a10d47832c855aaeb0c292950faa
+-
+  project:
     name: 'Dead Signal'
     players: '1'
     controls:
