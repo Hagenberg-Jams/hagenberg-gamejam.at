@@ -868,11 +868,11 @@
       Play with your mouse.
       Press right click to move to the selected destination.
       Press left click on a character to select it, press somewhere else to deselect it.
-      You can swap the selected Characters through scrolling.
-      When you have selected a character you can make it Interact with some objects.
+      You can swap the selected characters through scrolling.
+      When you have selected a character you can make it interact with some objects.
 
       Try to figure out what caused the issue at hand in the game and click your way through the story.
-      To Quit the game Press ALT F4
+      To quit the game, press ALT F4.
     description: |-
       The Wifi in South Hagenberg went offline again. What caused this!?
       Try to solve the mystery and turn the wifi on again.
@@ -903,7 +903,7 @@
     -
       file: south-hagenberg-the-premature-disconnection-Windows.zip
       platform: Windows
-      checksum: 9a9f23080eb8ead4e3dca200f3f859c83e99680fe2f00ac5cf30896f78d70829
+      checksum: ab1f4b819043900e404f5c494580461a2c9b52d9d0afe9f825a86272f5b01880
 -
   project:
     name: Spacebyte
