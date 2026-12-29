@@ -1,2 +1,48 @@
-# Projects for 2026 jam
-# Add project entries below using: php hyde jam:add-project
+-
+  project:
+    name: 'On My Radar'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      Rhythm game controls: WASD
+      progress through dialog: SPACE/LMB
+    description: |-
+      You, a snow bully driver in Greenland, spend your days trying to find rare metals for your exploitative company with a radar. Now they're doing layoffs, and you're stuck in your vehicle competing with a rival driver. Only one of you can keep the job- follow a week stuck alone together in a snowstorm.
+
+      *has 3 different endings!
+  team:
+    name: 'Arbeitsgruppe Schwul und Europäisch'
+    members:
+      - 'Rui Kremsmayr'
+      - Lutzlig
+      - 'Nadine Hilbert'
+      - 'Marsha Roscher'
+      - 'Ayana Adams'
+      - 'Mathias Achleitner'
+  category: purists
+  winner: 'no'
+  headerimage: on-my-radar_header.webp
+  images:
+    -
+      file: on-my-radar_image1_full.webp
+      thumb: on-my-radar_image1_thumb.webp
+    -
+      file: on-my-radar_image2_full.webp
+      thumb: on-my-radar_image2_thumb.webp
+    -
+      file: on-my-radar_image3_full.webp
+      thumb: on-my-radar_image3_thumb.webp
+    -
+      file: on-my-radar_image4_full.webp
+      thumb: on-my-radar_image4_thumb.webp
+  download:
+    -
+      file: on-my-radar-Linux.zip
+      platform: Linux
+      checksum: 0c4206703842aa498d9d8522b004a9d244e31732931873eac83c3eb6acad039d
+    -
+      file: on-my-radar-Windows.zip
+      platform: Windows
+      checksum: d4ccbbb8db96ea98e24ef98f390e761a715b3ab29e5e0e8cd7f1c43cb36da796
