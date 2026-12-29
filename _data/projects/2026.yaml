@@ -249,3 +249,48 @@
       file: squid-pro-quo-Windows.zip
       platform: Windows
       checksum: 9f315109364efd926fcb08244c885a0f8858366c17303ac060e6f181cc57a688
+-
+  project:
+    name: 'The Sandstorm'
+    players: '2'
+    controls:
+      - keyboard
+      - gamepad
+    controls_text: |-
+      - Keyboard: WASD (first input to join, afterwards to move).
+      - Gamepad: Face Buttons (YXAB) to join.
+      - Gamepad: Left Stick to move (after joining).
+
+      Press any button to start the intro cutscene from the title-screen or the outro-cutscene from the end-screen.
+      Alt+F4 to quit the game after the outro-cutscene stops. There is no qui button.
+    description: |-
+      A Local 2-Player Puzzle game set in a post-apocalptic future where a devastating sandstorm has caused the FH Hagenberg Wifi to malfunction (again).
+      The players must reconnect the electrical connections throughout the building without moving too far apart from one another.
+  team:
+    name: '🐟 Die Feuchten Arbeitslosen Spezifischen Spezifische 🐟'
+    members:
+      - Wapler
+      - 'Fat Pigeon'
+      - LostKar
+      - Pfaffenheimer
+  category: pragmatists
+  winner: 'no'
+  headerimage: the-sandstorm_header.webp
+  images:
+    -
+      file: the-sandstorm_image1_full.webp
+      thumb: the-sandstorm_image1_thumb.webp
+    -
+      file: the-sandstorm_image2_full.webp
+      thumb: the-sandstorm_image2_thumb.webp
+    -
+      file: the-sandstorm_image3_full.webp
+      thumb: the-sandstorm_image3_thumb.webp
+    -
+      file: the-sandstorm_image4_full.webp
+      thumb: the-sandstorm_image4_thumb.webp
+  download:
+    -
+      file: the-sandstorm-Windows.zip
+      platform: Windows
+      checksum: bfc2a96bad8f1ff94731af55ce5831dede95a07859ff30c2c742b390e889f36e
