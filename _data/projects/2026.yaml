@@ -451,7 +451,7 @@
       - Space or bottom key controller -> interact (choose body or interact with soul)
       - R -> Reset level
 
-      You want to aktivate your soul (flame) interacte with it with a body.
+      You want to activate your soul (flame), interact with it with a body.
       And try to get to the next points until you are free.
     description: |-
       You are a soul ready to be reborn, but you got lost on the way.
@@ -484,7 +484,7 @@
     -
       file: lost-soul-Windows.zip
       platform: Windows
-      checksum: 6687a0e3002466f74d6a640b1a4e4c3aa518546167798c4166caff40c6558a6a
+      checksum: cbc0b625f6afa010bab708e672360bbe1ef365056535e92b17bad87969d4e077
 -
   project:
     name: 'On My Radar'
