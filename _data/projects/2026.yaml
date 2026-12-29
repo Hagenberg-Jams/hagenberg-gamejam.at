@@ -148,3 +148,62 @@
       file: south-hagenberg-the-premature-disconnection-Windows.zip
       platform: Windows
       checksum: 77ddd87dac5fa435791599104fd84d0009efa463e76dfd22b54b61f4155bd331
+-
+  project:
+    name: 'Squid Pro Quo'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      - **Movement:** WASD
+      - **Interact:** E
+      - **Toggle Light:** F
+      - **Look:** Mouse
+    description: |-
+      You are Dr. Nicolas Trench, a deep-sea researcher aboard the *Leviathan 3*, a state-of-the-art research submarine sent to explore the darkest depths of the ocean.
+
+      But your expedition takes a terrifying turn. While descending into the abyss to collect research samples, a colossal creature emerges from the darkness. A giant squid attacks your submarine, leaving it critically damaged and sending you spiralling towards the ocean floor.
+
+      Stranded thousands of metres beneath the surface, cut off from the outside world, you are left with nothing but your portable sonar and your high-tech Abyss Suit. Your only hope is to explore the surrounding seabed, recover the missing parts, repair your submarine and re-establish contact with the mainland.
+
+      But the deeper you venture, the more you realise that the ocean is hiding things far worse than you could have imagined. Your sonar can reveal what lurks beyond your vision, but it cannot tell you what is watching you. Every signal could be a sign of life. Every shadow could be something waiting.
+
+      Down here, the darkness isn't just empty.
+      **And you are not alone!**
+  team:
+    name: 'Bug Busters'
+    members:
+      - 'David Gölzner'
+      - 'Kilian Wagner'
+      - 'Robert Schmied'
+      - 'Dominik Höftberger'
+      - 'Florian Riss'
+      - 'Armin Riederich'
+  category: pragmatists
+  winner: 'no'
+  headerimage: squid-pro-quo_header.webp
+  images:
+    -
+      file: squid-pro-quo_image1_full.webp
+      thumb: squid-pro-quo_image1_thumb.webp
+    -
+      file: squid-pro-quo_image2_full.webp
+      thumb: squid-pro-quo_image2_thumb.webp
+    -
+      file: squid-pro-quo_image3_full.webp
+      thumb: squid-pro-quo_image3_thumb.webp
+    -
+      file: squid-pro-quo_image4_full.webp
+      thumb: squid-pro-quo_image4_thumb.webp
+    -
+      file: squid-pro-quo_image5_full.webp
+      thumb: squid-pro-quo_image5_thumb.webp
+    -
+      file: squid-pro-quo_image6_full.webp
+      thumb: squid-pro-quo_image6_thumb.webp
+  download:
+    -
+      file: squid-pro-quo-Windows.zip
+      platform: Windows
+      checksum: 9f315109364efd926fcb08244c885a0f8858366c17303ac060e6f181cc57a688
