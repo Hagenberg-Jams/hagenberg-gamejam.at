@@ -360,6 +360,54 @@
       checksum: d4ccbbb8db96ea98e24ef98f390e761a715b3ab29e5e0e8cd7f1c43cb36da796
 -
   project:
+    name: Rudyation
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      - WASD: Move Santa
+      - Space: Dash
+      - Left-Click: Shoot Gun
+      - Right-Click: Shoot Cryo Gun (if enabled)
+
+      Shoot down enemies that try to reach the signal ovens. Survive all the waves to win. Defeat the Grinch.
+    description: "Santa has been ambushed by the Grinch! During all the chaos, Rudolph the Red-Nosed Reindeer has been captured... It's up to Santa to recover Rudolph by using his signal ovens to track Rudolph down. Do not let any evil monsters destroy the ovens!"
+  team:
+    name: "Santa's Reindeers"
+    members:
+      - 'Angbeen Azeem'
+      - 'Gustavo Lindenberg Pacheco'
+      - 'Martin Prommegger'
+      - 'Micah Heart Inkwell'
+      - 'Zoe McFife'
+  category: purists
+  winner: 'no'
+  headerimage: rudyation_header.webp
+  images:
+    -
+      file: rudyation_image1_full.webp
+      thumb: rudyation_image1_thumb.webp
+    -
+      file: rudyation_image2_full.webp
+      thumb: rudyation_image2_thumb.webp
+    -
+      file: rudyation_image3_full.webp
+      thumb: rudyation_image3_thumb.webp
+    -
+      file: rudyation_image4_full.webp
+      thumb: rudyation_image4_thumb.webp
+  download:
+    -
+      file: rudyation-Linux.zip
+      platform: Linux
+      checksum: e84565f137c2727ef6d958ee825692c647b61238190b5541e21b2893f9901f1c
+    -
+      file: rudyation-Windows.zip
+      platform: Windows
+      checksum: ef36d86f650dc019703866744e77c2f2bac45fbc6d904d476e711e40f5aa1552
+-
+  project:
     name: SackDÖÖMer
     players: '2'
     controls:
