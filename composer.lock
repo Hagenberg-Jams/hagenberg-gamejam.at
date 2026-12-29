@@ -1298,16 +1298,16 @@
         },
         {
             "name": "hagenberg-jams/jam-engine",
-            "version": "v0.4.27",
+            "version": "v0.4.28",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Hagenberg-Jams/jam-engine.git",
-                "reference": "baa5fc3ffa9b9530a2fd256d398e49f3cbe19367"
+                "reference": "322880097a551e5af742353f35c57be7386997ea"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Hagenberg-Jams/jam-engine/zipball/baa5fc3ffa9b9530a2fd256d398e49f3cbe19367",
-                "reference": "baa5fc3ffa9b9530a2fd256d398e49f3cbe19367",
+                "url": "https://api.github.com/repos/Hagenberg-Jams/jam-engine/zipball/322880097a551e5af742353f35c57be7386997ea",
+                "reference": "322880097a551e5af742353f35c57be7386997ea",
                 "shasum": ""
             },
             "require": {
@@ -1362,10 +1362,10 @@
             ],
             "description": "Reusable HydePHP engine for Hagenberg jam websites.",
             "support": {
-                "source": "https://github.com/Hagenberg-Jams/jam-engine/tree/v0.4.27",
+                "source": "https://github.com/Hagenberg-Jams/jam-engine/tree/v0.4.28",
                 "issues": "https://github.com/Hagenberg-Jams/jam-engine/issues"
             },
-            "time": "2026-12-29T20:31:52+00:00"
+            "time": "2026-12-29T23:11:52+00:00"
         },
         {
             "name": "hyde/framework",
