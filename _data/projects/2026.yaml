@@ -360,6 +360,101 @@
       checksum: d4ccbbb8db96ea98e24ef98f390e761a715b3ab29e5e0e8cd7f1c43cb36da796
 -
   project:
+    name: SackDÖÖMer
+    players: '2'
+    controls:
+      - keyboard
+    controls_text: |-
+      Both players share a keyboard. Press `Esc` to pause.
+
+      ### Player 1
+
+      Pick your fighter with `W` and `S`. Press `G` to ready up, then press it again to lock in your delay.
+
+      Move through the maze with `WASD`. Hold `G` to aim and press `H` to throw the ball.
+
+      **In a fight**
+
+      - Move with `A` and `D`, jump with `W` and duck with `S`.
+      - Press `G` for a light punch or `H` for a heavy one.
+      - Press `B` for a light kick or `N` for a heavy one.
+      - Hold `V` to block.
+      - Press `J` to use your special when the meter is full.
+
+      ### Player 2 (arrow keys and numpad)
+
+      Pick your fighter with `↑` and `↓`. Press `7` on the numpad to ready up, then press it again to lock in your delay.
+
+      Move through the maze with the arrow keys. Hold `7` to aim and press `8` to throw the ball.
+
+      **In a fight**
+
+      - Move with `←` and `→`, jump with `↑` and duck with `↓`.
+      - Press `7` for a light punch or `8` for a heavy one.
+      - Press `4` for a light kick or `5` for a heavy one.
+      - Hold `1` to block.
+      - Press `9` to use your special when the meter is full.
+
+      Grab a friend and a keyboard with a numpad. Select **New Game**, pick your fighters and ready up.
+
+      You have 5 seconds to lock in your delay. Aim for 0 ms, or go for 500 ms on purpose and try to grab the Latency Swap buff to make it your opponent’s problem.
+    description: |-
+      Local 2-player combat game. A game lasts up to 3 rounds. First player to win 2 rounds wins the game.
+
+      Each round has 3 phases.
+
+      1. **Latency determination** - Each player plays a minigame to determine their input lag for the fight.
+      2. **Scavenge** - Both players run through a maze and collect buffs. Hit the other player with the ball to start the fight and steal one of their buffs.
+      3. **FIGHT** - The players duke it out. Winner takes the round.
+  team:
+    name: Sackgooner
+    members:
+      - 'Roman Groiss'
+      - 'Neo Theißl'
+      - 'Theresa Ebner'
+  category: pilots
+  winner: 'no'
+  headerimage: sackdoomer_header.webp
+  images:
+    -
+      file: sackdoomer_image1_full.webp
+      thumb: sackdoomer_image1_thumb.webp
+    -
+      file: sackdoomer_image2_full.webp
+      thumb: sackdoomer_image2_thumb.webp
+    -
+      file: sackdoomer_image3_full.webp
+      thumb: sackdoomer_image3_thumb.webp
+    -
+      file: sackdoomer_image4_full.webp
+      thumb: sackdoomer_image4_thumb.webp
+    -
+      file: sackdoomer_image5_full.webp
+      thumb: sackdoomer_image5_thumb.webp
+    -
+      file: sackdoomer_image6_full.webp
+      thumb: sackdoomer_image6_thumb.webp
+    -
+      file: sackdoomer_image7_full.webp
+      thumb: sackdoomer_image7_thumb.webp
+    -
+      file: sackdoomer_image8_full.webp
+      thumb: sackdoomer_image8_thumb.webp
+  download:
+    -
+      file: sackdoomer-macOS.zip
+      platform: macOS
+      checksum: 1f1aeb519503229ae1ad86c8ac6e012977ad6dec8b23a3a48f09d54563f4c0cd
+    -
+      file: sackdoomer-Web.zip
+      platform: Web
+      checksum: ade56b08da3b5bc7f8260df2ab2869a3d2a34bfaa4c4d33d9de5f28826f62a50
+    -
+      file: sackdoomer-Windows.zip
+      platform: Windows
+      checksum: 0e74fd4ca6a66a9daf15caa118bf641653d068d66fddb056a961d245c0620f20
+-
+  project:
     name: 'South Hagenberg: The Premature Disconnection'
     players: '1'
     controls:
