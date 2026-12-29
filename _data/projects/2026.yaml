@@ -185,7 +185,7 @@
       Ever wanted to try out an ordinary cashier job? Here is your excellent opportunity to do overtime
       because the manager delegated his job to you AGAIN. 
       It's quite simple to finish the shift, just follow the rules. Simple as that.
-      Disclaimer: In case of heart attack, no liability is taken neither by store owners, nor by developers.
+      Disclaimer: In case of heart attack, no liability is taken either by store owners or by developers.
   team:
     name: 'Late to the Party'
     members:
@@ -214,7 +214,7 @@
     -
       file: dead-air-checkout-nite-mart-Windows.zip
       platform: Windows
-      checksum: f929ed47a566188262c76b6cbd69bd3b9691a10d47832c855aaeb0c292950faa
+      checksum: d01df54dae365ed253f215c92f22870e18d9a3ce31253f7bc2ad9f8d185a639c
 -
   project:
     name: 'Dead Signal'
