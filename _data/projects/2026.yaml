@@ -1019,7 +1019,7 @@
       - keyboard
       - mouse
     controls_text: |-
-      Game is made for PC, specifically windows PCs
+      Game is made for PC, specifically Windows PCs
 
       - WASD - movement. Both in the cockpit and when piloting the mining drone
       - Mouse - look around
@@ -1065,7 +1065,7 @@
     -
       file: the-enigma-signal-Windows.zip
       platform: Windows
-      checksum: 887c0c2a67c9847ce8357cf58df97146d065e587a2fae4478b852b15ea5bbf6c
+      checksum: 452af3ca64df0c10f35efd3aa70d1695ebb177fd4942e5c041f8773195fb5ba6
 -
   project:
     name: 'The Sandstorm'
