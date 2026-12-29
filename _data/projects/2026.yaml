@@ -369,8 +369,6 @@
       - E - Interact
       - Spacebar - Jump
       - WASD against a climbable wall - Climb
-
-      Game is unplayable, except in Godot Engine 4.8
     description: |-
       Idea:
 
@@ -403,8 +401,8 @@
     -
       file: infinicable-Windows.zip
       platform: Windows
-      checksum: 9ccca2fdb6380db19e364c31ad43353b273dce8f178723befac51e61cd2fe006
-      size: 63559969
+      checksum: d0298ff63530f08a4ab86b1cb5ec9d277b4435d0c1edb2b8b0071f71569f1136
+      size: 39246959
 -
   project:
     name: 'Lost In Space'
