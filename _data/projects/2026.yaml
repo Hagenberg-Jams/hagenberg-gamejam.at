@@ -445,6 +445,9 @@
       thumb: lost-in-space_image4_thumb.webp
   download:
     -
+      file: 'https://precup.itch.io/lost-in-space'
+      platform: Web
+    -
       file: lost-in-space-Web.zip
       platform: Web
       checksum: f98d7cb7bea7688be8a9b31fc42ab9ff93cb90ad7611cdc296d95d76b8cdc34a
