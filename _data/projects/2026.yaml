@@ -1,5 +1,55 @@
 -
   project:
+    name: 'Cast Away'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      - **Movement:** WASD
+      - **Shooting:** Left Mouse Button (LMB)
+      - **Jumping:** Spacebar
+
+      Your mission is to protect the satellite from incoming monsters. Shoot them before they can attack and destroy it!
+
+      Defeated monsters drop upgrades that increase your power and help you survive increasingly dangerous waves.
+
+      Keep the satellite intact until the timer reaches zero to win the game. If the satellite is destroyed before time runs out, you lose!
+    description: |-
+      You are a witch stranded in a foreign dimension after your broomstick breaks down. Luckily, you discover a satellite and find a way to order a replacement broomstick through BabaYagaExpress!
+
+      However, before your order can be completed, you need to establish a connection. Until then, you must protect the satellite from waves of monsters using your magic wand and the upgrades you collect along the way.
+  team:
+    name: 'Big Quack'
+    members:
+      - 'Conny Pleichl'
+      - 'Alexander Strauss'
+      - 'Leonie Sattlecker'
+      - 'Maurice Michaeler'
+      - 'Jonathan Kirchsteiger'
+  category: pragmatists
+  winner: 'no'
+  headerimage: cast-away_header.webp
+  images:
+    -
+      file: cast-away_image1_full.webp
+      thumb: cast-away_image1_thumb.webp
+    -
+      file: cast-away_image2_full.webp
+      thumb: cast-away_image2_thumb.webp
+    -
+      file: cast-away_image3_full.webp
+      thumb: cast-away_image3_thumb.webp
+    -
+      file: cast-away_image4_full.webp
+      thumb: cast-away_image4_thumb.webp
+  download:
+    -
+      file: cast-away-Windows.zip
+      platform: Windows
+      checksum: 16493067199657d87163d951e5c0bd00367c5ffa502894e42063d1619d73838a
+-
+  project:
     name: 'On My Radar'
     players: '1'
     controls:
