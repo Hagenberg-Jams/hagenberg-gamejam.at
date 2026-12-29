@@ -360,6 +360,62 @@
       checksum: d4ccbbb8db96ea98e24ef98f390e761a715b3ab29e5e0e8cd7f1c43cb36da796
 -
   project:
+    name: 'Pilz am Bau'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      **CAMERA**
+      Move: 'WASD'
+      Zoom: 'Mousewheel' or 'Q / E'
+      Pause: 'Esc'
+
+      The bottom right screen tells you which team is currently broadcasting from which room. Use the environment (like turning off lights or making loud noises) to disrupt or even stop them from broadcasting.
+      The bar on the far right tells you the publics current opinion - if it falls to 0, they will tear the house down and the mold with it. If it reaches the top, the TV crew will give up probably die of lung poisoning (deservedly so)
+
+      !DISCLAIMER! This game contains light swearing and a lot mold
+    description: |-
+      In a little house on the outskirts of town, there resides a peaceful, lovable mold which has taken residence all over the seemingly vacant building. 
+      Its peace is threatened when the local television crew seeks to expose the molds presence to the public! Should they convince the people, that the house is moldy, the community would tear it down and probably place a data-center or something in its stead.
+
+      The mold needs YOU to help interrupt the filmcrews broadcast in order to stop them from showing the public just how moldy the house really is and saving your little friend!
+  team:
+    name: 'Sluttermäuse Inc.'
+    members:
+      - 'Selina Behrens'
+      - 'Simone Feldbacher'
+      - 'Lex Gärtner'
+      - 'Jess Neuburger'
+      - 'J.S. Schönbauer'
+      - 'Martin Siedler'
+  category: purists
+  winner: 'no'
+  headerimage: pilz-am-bau_header.webp
+  images:
+    -
+      file: pilz-am-bau_image1_full.webp
+      thumb: pilz-am-bau_image1_thumb.webp
+    -
+      file: pilz-am-bau_image2_full.webp
+      thumb: pilz-am-bau_image2_thumb.webp
+    -
+      file: pilz-am-bau_image3_full.webp
+      thumb: pilz-am-bau_image3_thumb.webp
+    -
+      file: pilz-am-bau_image4_full.webp
+      thumb: pilz-am-bau_image4_thumb.webp
+  download:
+    -
+      file: pilz-am-bau-Linux.zip
+      platform: Linux
+      checksum: d93f05f3ffef6e00199831e6bb54442cc5f3d05e73dc38d09572e0b5a90e09a4
+    -
+      file: pilz-am-bau-Windows.zip
+      platform: Windows
+      checksum: ac677985cb664d4f391da2f41335a2fff88e22989496d18269ed36f191d38675
+-
+  project:
     name: Rudyation
     players: '1'
     controls:
