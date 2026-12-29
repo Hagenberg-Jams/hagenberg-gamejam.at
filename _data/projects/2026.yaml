@@ -547,9 +547,9 @@
       Pause: 'Esc'
 
       The bottom right screen tells you which team is currently broadcasting from which room. Use the environment (like turning off lights or making loud noises) to disrupt or even stop them from broadcasting.
-      The bar on the far right tells you the publics current opinion - if it falls to 0, they will tear the house down and the mold with it. If it reaches the top, the TV crew will give up probably die of lung poisoning (deservedly so)
+      The bar on the far right tells you the public's current opinion - if it falls to 0, they will tear the house down and the mold with it. If it reaches the top, the TV crew will give up and probably die of lung poisoning (deservedly so)
 
-      !DISCLAIMER! This game contains light swearing and a lot mold
+      !DISCLAIMER! This game contains light swearing and a lot of mold
     description: |-
       In a little house on the outskirts of town, there resides a peaceful, lovable mold which has taken residence all over the seemingly vacant building. 
       Its peace is threatened when the local television crew seeks to expose the mold's presence to the public! Should they convince the people that the house is moldy, the community would tear it down and probably place a data-center or something in its stead.
@@ -584,11 +584,11 @@
     -
       file: pilz-am-bau-Linux.zip
       platform: Linux
-      checksum: 1997fb0224b06daaebf0f6a5651f16f64929254bec1b88718aa4f15fdcbc918b
+      checksum: 60795ecb13e83e41d7dfcbdbcc3d0d42d2ca5216214bf0348e5c91c3be1cfac0
     -
       file: pilz-am-bau-Windows.zip
       platform: Windows
-      checksum: fe2f6533c679cb5c6e6eb14aba4d00e45c89bdf10d8ddcd108d9166f14f471c6
+      checksum: 90e6ea3f281b2f00e839800c68b561af87c4d77ba3678ed8f0a2308c039546ae
 -
   project:
     name: 'Please Reconnect'
