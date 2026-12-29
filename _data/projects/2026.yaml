@@ -456,7 +456,7 @@
     description: |-
       You are a soul ready to be reborn, but you got lost on the way.
       Deep in the darkness you find a body and can control it, but be careful, you can only control bodies near you.
-      With the help of the soulless bodys try to find a path / way to heaven or the you destined body
+      With the help of the soulless bodies, try to find a path / way to heaven or to your destined body.
 
       Everything is made by human hand.
       No assets or AI used.
@@ -484,7 +484,7 @@
     -
       file: lost-soul-Windows.zip
       platform: Windows
-      checksum: 5c31ca0339cc3ee4c2baf4febd470d29eca52112cbbd9e30fb14a2afe2f2ed62
+      checksum: 6687a0e3002466f74d6a640b1a4e4c3aa518546167798c4166caff40c6558a6a
 -
   project:
     name: 'On My Radar'
