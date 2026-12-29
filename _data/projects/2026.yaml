@@ -874,7 +874,7 @@
       Try to figure out what caused the issue at hand in the game and click your way through the story.
       To Quit the game Press ALT F4
     description: |-
-      The Wifi in Southhagenberg went offline again what caused this!?
+      The Wifi in South Hagenberg went offline again. What caused this!?
       Try to solve the mystery and turn the wifi on again.
   team:
     name: 'Bremer Stadtmusikanten'
@@ -903,7 +903,7 @@
     -
       file: south-hagenberg-the-premature-disconnection-Windows.zip
       platform: Windows
-      checksum: 77ddd87dac5fa435791599104fd84d0009efa463e76dfd22b54b61f4155bd331
+      checksum: 9a9f23080eb8ead4e3dca200f3f859c83e99680fe2f00ac5cf30896f78d70829
 -
   project:
     name: Spacebyte
