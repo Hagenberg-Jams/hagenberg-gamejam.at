@@ -366,7 +366,7 @@
     description: |-
       Idea:
 
-      The main character wants to watch TV but it suddenly turns off. They noticed a long cable from the TV going to the basement and decided to follow it as it may lead to why the TV isn't working. On the way to the end of the cable they encounter multiple riddles and obstacles.
+      The main character wants to watch TV but it suddenly turns off. They notice a long cable from the TV going to the basement and decide to follow it as it may lead to why the TV isn't working. On the way to the end of the cable they encounter multiple riddles and obstacles.
   team:
     name: Elysion
     members:
@@ -395,7 +395,7 @@
     -
       file: infinicable-Windows.zip
       platform: Windows
-      checksum: 639c8d1dbe3cfd35b1cd473a2cd8e0695413a211e6b98efffd04f0c55f29cc20
+      checksum: 9ccca2fdb6380db19e364c31ad43353b273dce8f178723befac51e61cd2fe006
 -
   project:
     name: 'Lost In Space'
