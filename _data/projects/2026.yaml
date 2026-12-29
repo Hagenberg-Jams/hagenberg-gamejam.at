@@ -353,6 +353,48 @@
       checksum: f51d86c3b7eb6da2b231b2c4368303e01cdf8a85541ce3d5c90790aabd459724
 -
   project:
+    name: 'Lost In Space'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      - Moving & clicking (holding) left mouse button
+      - SPACE, engine on
+      - G, helper key
+      - A, achievements
+
+      Open this link, play in fullscreen
+      https://precup.itch.io/lost-in-space
+    description: 'An astronaut runs out of fuel in space without any signal and has to mine asteroids in order to get energy and get back home.'
+  team:
+    name: 'toppingless sandwich'
+    members:
+      - mali
+      - dave
+  category: pragmatists
+  winner: 'no'
+  headerimage: lost-in-space_header.webp
+  images:
+    -
+      file: lost-in-space_image1_full.webp
+      thumb: lost-in-space_image1_thumb.webp
+    -
+      file: lost-in-space_image2_full.webp
+      thumb: lost-in-space_image2_thumb.webp
+    -
+      file: lost-in-space_image3_full.webp
+      thumb: lost-in-space_image3_thumb.webp
+    -
+      file: lost-in-space_image4_full.webp
+      thumb: lost-in-space_image4_thumb.webp
+  download:
+    -
+      file: lost-in-space-Web.zip
+      platform: Web
+      checksum: f98d7cb7bea7688be8a9b31fc42ab9ff93cb90ad7611cdc296d95d76b8cdc34a
+-
+  project:
     name: 'On My Radar'
     players: '1'
     controls:
