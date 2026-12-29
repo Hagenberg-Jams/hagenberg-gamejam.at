@@ -761,3 +761,63 @@
       file: the-sandstorm-Windows.zip
       platform: Windows
       checksum: bfc2a96bad8f1ff94731af55ce5831dede95a07859ff30c2c742b390e889f36e
+-
+  project:
+    name: 'Uranium Diver'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+      - gamepad
+    controls_text: |-
+      | Action        | Mouse and Keyboard | Controller                   |
+      | ------------- | ------------------ | ---------------------------- |
+      | Turn Left     | A / Left Arrow     | Left Stick / D-Pad Left      |
+      | Turn Right    | D / Right Arrow    | Left Stick / D-Pad Right     |
+      | Boost Up      | Space              | Left Trigger                 |
+      | Boost Forward | Shift              | Right Trigger                |
+      | Lights        | F                  | Y (Xbox) / Triangle (PS)     |
+      | Sonar         | Left Mouse Button  | Right Stick                  |
+      | Undock        | Click "Undock"     | Start (Xbox) / Options (PS)  |
+    description: |-
+      You play as a little submarine that is tasked with collecting uranium from the sea floor.
+      The water is home to dangerous animals and other hazards!
+      The mothership provides recharging, repairs and upgrades so you can go even deeper.
+  team:
+    name: SpeedMann
+    members:
+      - 'Michael Wachlhofer'
+  category: pragmatists
+  winner: 'no'
+  headerimage: uranium-diver_header.webp
+  images:
+    -
+      file: uranium-diver_image1_full.webp
+      thumb: uranium-diver_image1_thumb.webp
+    -
+      file: uranium-diver_image2_full.webp
+      thumb: uranium-diver_image2_thumb.webp
+    -
+      file: uranium-diver_image3_full.webp
+      thumb: uranium-diver_image3_thumb.webp
+    -
+      file: uranium-diver_image4_full.webp
+      thumb: uranium-diver_image4_thumb.webp
+    -
+      file: uranium-diver_image5_full.webp
+      thumb: uranium-diver_image5_thumb.webp
+    -
+      file: uranium-diver_image6_full.webp
+      thumb: uranium-diver_image6_thumb.webp
+    -
+      file: uranium-diver_image7_full.webp
+      thumb: uranium-diver_image7_thumb.webp
+  download:
+    -
+      file: uranium-diver-Linux.zip
+      platform: Linux
+      checksum: cd577be7733fa1061414d54bc7bfe8e033c13ce5cc6ee139fb6b36aefc32cf1a
+    -
+      file: uranium-diver-Windows.zip
+      platform: Windows
+      checksum: fe0692cc8daf7d0390078e9235742bfd201ee1f347698f2979a8be0c8cc6489b
