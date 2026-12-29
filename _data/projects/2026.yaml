@@ -420,7 +420,10 @@
 
       Open this link, play in fullscreen
       https://precup.itch.io/lost-in-space
-    description: 'An astronaut runs out of fuel in space without any signal and has to mine asteroids in order to get energy and get back home.'
+    description: |-
+      An astronaut runs out of fuel in space without any signal and has to mine asteroids in order to get energy and get back home.
+
+      Play the game online at [precup.itch.io/lost-in-space](https://precup.itch.io/lost-in-space)!
   team:
     name: 'toppingless sandwich'
     members:
