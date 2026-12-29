@@ -313,7 +313,7 @@
       checksum: 304865f35c6781b89a3ea9ebd1223f41b8273083889e949924d8b8a951505571
 -
   project:
-    name: 'End of Signal - the final transmissions of ksuz'
+    name: 'End of Signal – The Final Transmissions of Ksuz'
     players: '1'
     controls:
       - keyboard
@@ -323,7 +323,7 @@
       * Space for Dialogue
     description: 'The player must investigate a series of lost spacecraft by steering a space probe and deciphering signals.'
   team:
-    name: 'The scholars of ksuz (René)'
+    name: 'The Scholars of Ksuz (René)'
     members:
       - 'Anna Ludwig'
       - 'Luka Mach'
@@ -349,7 +349,7 @@
     -
       file: end-of-signal-the-final-transmissions-of-ksuz-Windows.zip
       platform: Windows
-      checksum: f9dd18279054111e35573d80117e495daa24941828e02b13d813d33787e3641c
+      checksum: a1e623a2a9d2d4912a2d7099764e9cd29f3444c4405778246852f0f0dcc67dd8
 -
   project:
     name: InfiniCable
