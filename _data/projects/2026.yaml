@@ -1081,7 +1081,7 @@
       Press any button to start the intro cutscene from the title-screen or the outro-cutscene from the end-screen.
       Alt+F4 to quit the game after the outro-cutscene stops. There is no qui button.
     description: |-
-      A Local 2-Player Puzzle game set in a post-apocalptic future where a devastating sandstorm has caused the FH Hagenberg Wifi to malfunction (again).
+      A Local 2-Player Puzzle game set in a post-apocalyptic future where a devastating sandstorm has caused the FH Hagenberg Wifi to malfunction (again).
       The players must reconnect the electrical connections throughout the building without moving too far apart from one another.
   team:
     name: '🐟 Die Feuchten Arbeitslosen Spezifischen Spezifische 🐟'
@@ -1110,7 +1110,7 @@
     -
       file: the-sandstorm-Windows.zip
       platform: Windows
-      checksum: bfc2a96bad8f1ff94731af55ce5831dede95a07859ff30c2c742b390e889f36e
+      checksum: 631ba95766d7766c1478da51c1984d5c9ac7038033f92b344351852751ea4bdd
 -
   project:
     name: 'Uranium Diver'
