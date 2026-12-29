@@ -96,3 +96,55 @@
       file: on-my-radar-Windows.zip
       platform: Windows
       checksum: d4ccbbb8db96ea98e24ef98f390e761a715b3ab29e5e0e8cd7f1c43cb36da796
+-
+  project:
+    name: 'South Hagenberg: The Premature Disconnection'
+    players: '1'
+    controls:
+      - mouse
+    controls_text: |-
+      - Mouse
+          - Right Click (Move Characters)
+          - Left Click (Interact)
+
+      - ALT F4 (Quit Game)
+
+      Play with your mouse.
+      Press right click to move to the selected destination.
+      Press left click on a character to select it, press somewhere else to deselect it.
+      You can swap the selected Characters through scrolling.
+      When you have selected a character you can make it Interact with some objects.
+
+      Try to figure out what caused the issue at hand in the game and click your way through the story.
+      To Quit the game Press ALT F4
+    description: |-
+      The Wifi in Southhagenberg went offline again what caused this!?
+      Try to solve the mystery and turn the wifi on again.
+  team:
+    name: 'Bremer Stadtmusikanten'
+    members:
+      - 'Thomas Scherleithner'
+      - 'Julian Stögmüller'
+      - 'Julian Brunner'
+      - 'Lena Schweighofer'
+  category: pragmatists
+  winner: 'no'
+  headerimage: south-hagenberg-the-premature-disconnection_header.webp
+  images:
+    -
+      file: south-hagenberg-the-premature-disconnection_image1_full.webp
+      thumb: south-hagenberg-the-premature-disconnection_image1_thumb.webp
+    -
+      file: south-hagenberg-the-premature-disconnection_image2_full.webp
+      thumb: south-hagenberg-the-premature-disconnection_image2_thumb.webp
+    -
+      file: south-hagenberg-the-premature-disconnection_image3_full.webp
+      thumb: south-hagenberg-the-premature-disconnection_image3_thumb.webp
+    -
+      file: south-hagenberg-the-premature-disconnection_image4_full.webp
+      thumb: south-hagenberg-the-premature-disconnection_image4_thumb.webp
+  download:
+    -
+      file: south-hagenberg-the-premature-disconnection-Windows.zip
+      platform: Windows
+      checksum: 77ddd87dac5fa435791599104fd84d0009efa463e76dfd22b54b61f4155bd331
