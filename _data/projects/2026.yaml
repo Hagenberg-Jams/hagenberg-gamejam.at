@@ -546,6 +546,79 @@
       checksum: ac677985cb664d4f391da2f41335a2fff88e22989496d18269ed36f191d38675
 -
   project:
+    name: 'Please Reconnect'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      - **Move / look:** WASD or arrow keys / mouse
+      - **Sprint:** Shift
+      - **Jump:** Space (press again in mid-air with the antenna fully extended for a spring jump)
+      - **Crouch:** Hold Ctrl or C
+      - **Extend / retract antenna:** E / Q or mouse wheel up / down (hold for continuous travel)
+      - **Interact:** F (pick up, drop or deliver a battery, repair a tower, recover an old robot shell)
+      - **Plant / collect antenna:** T
+      - **Island map:** M
+      - **Replay / dismiss Juniper's last message:** J / Enter
+      - **Transmission log:** L (every Juniper line this run, newest first)
+      - **Abandon robot and deploy a new one:** Hold R
+      - **Reduce flicker:** G
+      - **Switch music arrangement:** B
+      - **Release / capture mouse:** Esc / left click
+      - **Screenshot:** F12 (HUD hidden) / Shift+F12 (with HUD)
+
+      Open `project.godot` in Godot 4.8 and press **F5**, or start an exported build. Choose **New Game** on the title screen to begin on the shore. **Continue** resumes from your last autosave.
+
+      - Follow the pier and jump across the containers to the lantern, then press **F** beside the smoking backpack to recover your antenna.
+      - When the picture turns to static, keep moving. Footsteps and directional beeps guide you: with a battery you hear the nearest unrepaired tower, and without one you hear the depot.
+      - Falling into deep water, touching live wires or getting hit by lightning cuts the feed. Hold **R** to deploy a new robot. Your old shells stay where they fell, and you can use them as steps.
+      - To shoo perched gulls off the antenna, lower it, or spin the robot in a full circle to fling them off.
+    description: |-
+      Your delivery boat crashes and you wake up as a small maintenance robot on the beach of a quiet resource island. The island has gone silent, and the humans on the main island are too afraid of the wild to come themselves. Juniper is a rookie operator who is filling in for her missing predecessor, Martha. She talks you through the job over the headset and keeps misnaming the goats, gulls and foxes she sees through your camera.
+
+      You see the island only through your own video feed. The farther you go from network coverage, the worse it gets: tearing, faded colour, static, and at zero signal no picture at all. Raise your telescopic antenna for a clearer feed, but watch out: it catches the wind, snags on beams, attracts perching gulls and draws lightning in the storm. You can also plant the antenna as a relay to reach into dead zones and power purple sockets.
+
+      To win, carry batteries from the depot to the Village, Windmill, Harbour and Summit towers, in any order, and repair all four. Every repair restores coverage across part of the island. When the network is back, you receive the final transmission and choose whether to stay on as the island's keeper.
+  team:
+    name: 'Dr. Christophs Psychiatrie für AI Psychosis'
+    members:
+      - 'Christoph Daxerer'
+      - 'Julian Schachinger'
+      - 'Bernhard Unterberger'
+      - 'Tim Plaimer'
+      - 'Patrick Wegerer'
+  category: pilots
+  winner: 'no'
+  headerimage: please-reconnect_header.webp
+  images:
+    -
+      file: please-reconnect_image1_full.webp
+      thumb: please-reconnect_image1_thumb.webp
+    -
+      file: please-reconnect_image2_full.webp
+      thumb: please-reconnect_image2_thumb.webp
+    -
+      file: please-reconnect_image3_full.webp
+      thumb: please-reconnect_image3_thumb.webp
+    -
+      file: please-reconnect_image4_full.webp
+      thumb: please-reconnect_image4_thumb.webp
+  download:
+    -
+      file: please-reconnect-Linux.zip
+      platform: Linux
+      checksum: 5987d6c006547865ba4815c3617c13e2c76f9a868c649ff8206954259a220000
+    -
+      file: please-reconnect-macOS.zip
+      platform: macOS
+      checksum: a8944d8fa9be535318ceb9427e3a2e1ad72ff77226c8936882051f652a8cb4e3
+    -
+      file: please-reconnect-Windows.zip
+      platform: Windows
+      checksum: 2873b456ff81d399795981d6cd13087417a66ec964f81d4219f2bbe902527aa3
+-
+  project:
     name: 'Radio Silence'
     players: '1'
     controls:
