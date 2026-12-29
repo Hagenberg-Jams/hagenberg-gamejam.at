@@ -135,7 +135,7 @@
       Rotate the layers around to position the boosters in the way you want to go, then navigate from one signal tower to the next.
 
       Dialogs can either be navigated via mouse, space (space + ESC for quick skip), or any rotation of the cube.
-    description: 'Navigate your Rubiks Ship around space to find out why the Planet exploded!'
+    description: "Navigate your Rubik's Ship around space to find out why the Planet exploded!"
   team:
     name: 'Nocturnal Ducks'
     members:
@@ -162,7 +162,7 @@
     -
       file: cubed-in-space-Windows.zip
       platform: Windows
-      checksum: d069e9996760d0527b5fef313ecae0dde552da0f479c0cb1522e28309764bf89
+      checksum: a632896b1a6a24556009e1b09dad2d8b1be004c2c3d3b58cefbe9d0a52f3abdc
 -
   project:
     name: 'Dead Air Checkout: Nite Mart'
