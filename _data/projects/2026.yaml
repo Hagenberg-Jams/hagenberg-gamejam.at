@@ -344,6 +344,54 @@
       checksum: 77ddd87dac5fa435791599104fd84d0009efa463e76dfd22b54b61f4155bd331
 -
   project:
+    name: Spacebyte
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      - WASD: Forward, Left, Back, Right
+      - Tab: Map (Scribble via Mouse Down)
+      - E: Interact with objects
+
+      Download the Windows build and launch the exe. Everything should work just fine I hope. Good luck. Tutorial included in the game, however good luck with the complexity.
+    description: 'You wake up in a very old and crappy space vessle. You try to navigate yourself through it. You try to do the best you can with what you have, reuse scrap, build connections, lose connections & more.'
+  team:
+    name: Macrohard
+    members:
+      - 'Faris Lehner'
+      - 'Max Hartner'
+  category: purists
+  winner: 'no'
+  headerimage: spacebyte_header.webp
+  images:
+    -
+      file: spacebyte_image1_full.webp
+      thumb: spacebyte_image1_thumb.webp
+    -
+      file: spacebyte_image2_full.webp
+      thumb: spacebyte_image2_thumb.webp
+    -
+      file: spacebyte_image3_full.webp
+      thumb: spacebyte_image3_thumb.webp
+    -
+      file: spacebyte_image4_full.webp
+      thumb: spacebyte_image4_thumb.webp
+  download:
+    -
+      file: spacebyte-Linux.zip
+      platform: Linux
+      checksum: 75a50eeefbeeb58aa2819af58614c2bab70ccf5d116a70906cc7dae909e0a265
+    -
+      file: spacebyte-macOS.zip
+      platform: macOS
+      checksum: 660fba9bf88bd0f7e36c7af064759e1ce850d34abba94603aa1392eb97697a0b
+    -
+      file: spacebyte-Windows.zip
+      platform: Windows
+      checksum: 62f18ee41a5a0a093357e201acc55ce90f15fbd23a2c23a6289ee7d1f942d9ea
+-
+  project:
     name: 'Squid Pro Quo'
     players: '1'
     controls:
