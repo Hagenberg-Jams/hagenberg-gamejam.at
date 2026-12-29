@@ -499,6 +499,53 @@
       checksum: ac677985cb664d4f391da2f41335a2fff88e22989496d18269ed36f191d38675
 -
   project:
+    name: 'Radio Silence'
+    players: '1'
+    controls:
+      - keyboard
+      - mouse
+    controls_text: |-
+      Movement: WASD
+      Sprint: Shift
+      Look around: Mouse
+      Interact: E
+      Throw: Q
+      Flashlight: F
+
+      Collect stuff from the ground and throw it in the boxes next to the buildings to repair the satellite.
+    description: |-
+      You work at "Guardpost", a government facility to surveil and process signals from outer space in order to search for Alien activity. One cold evening 4 of the satellites have a fallout and unfortunately the ATV is broken, therefore you must go and fix them. 
+      After the final repair, you hear Gleep Glorp noises...
+  team:
+    name: 'Team Edward'
+    members:
+      - 'Florian Beckerle'
+      - 'Stefan Freinschlag'
+      - 'Lorenz Haas'
+      - 'Eva Springl'
+  category: purists
+  winner: 'no'
+  headerimage: radio-silence_header.webp
+  images:
+    -
+      file: radio-silence_image1_full.webp
+      thumb: radio-silence_image1_thumb.webp
+    -
+      file: radio-silence_image2_full.webp
+      thumb: radio-silence_image2_thumb.webp
+    -
+      file: radio-silence_image3_full.webp
+      thumb: radio-silence_image3_thumb.webp
+    -
+      file: radio-silence_image4_full.webp
+      thumb: radio-silence_image4_thumb.webp
+  download:
+    -
+      file: radio-silence-Windows.zip
+      platform: Windows
+      checksum: 39734976d578f54f75553513dee68f10f91cc8da8c53618933239bae5ff83475
+-
+  project:
     name: Rudyation
     players: '1'
     controls:
