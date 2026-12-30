@@ -13,6 +13,8 @@ class LocalValetDriver extends ValetDriver
     public function isStaticFile(string $sitePath, string $siteName, string $uri): string|false
     {
         $siteRoot = $sitePath . '/_site';
+        // A trailing slash leads to the same page, as on the live site: /admin/ is /admin.
+        $uri = $uri === '/' ? $uri : rtrim($uri, '/');
 
         // 1. Special case: homepage
         if ($uri === '/' || $uri === '') {
@@ -60,6 +62,7 @@ class LocalValetDriver extends ValetDriver
     public function frontControllerPath(string $sitePath, string $siteName, string $uri): string
     {
         $siteRoot = $sitePath . '/_site';
+        $uri = $uri === '/' ? $uri : rtrim($uri, '/');
 
         // If isStaticFile returns false, try again with HTML fallbacks
         // 1. Homepage
@@ -84,6 +87,9 @@ class LocalValetDriver extends ValetDriver
 
         // 4. 404 page
         if (file_exists($notFound = $siteRoot . '/404.html')) {
+            // With the status of a missing page, as on the live site.
+            http_response_code(404);
+
             return $notFound;
         }
 
